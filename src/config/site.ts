@@ -70,37 +70,33 @@ export interface SiteConfig {
 }
 
 export const site: SiteConfig = {
-  name: 'Anvil Quest Wiki',
-  shortName: 'AQ Wiki',
-  description:
-    'Complete Anvil Quest wiki with boss guides, tier lists, codes, item locations, and beginner tips. Every guide carries a last-verified date.',
-  domain: 'anvil.wiki',
-  tagline: 'Your forge for everything Anvil Quest',
+  name: 'Reverse Tower Defense Wiki',
+  shortName: 'RTD Wiki',
+  description: 'Reverse Tower Defense wiki with codes status, a 26-unit tier list, Nightmare map guides, runes, crates, and Music Notes. Last verified December 18, 2026.',
+  domain: 'reversetowerdefense.online',
+  tagline: 'Attack the towers. Break the base before energy runs out.',
   legalNotice:
-    'Anvil Quest Wiki is a fan-made community site. Not affiliated with or endorsed by the game developer.',
-  // 👉 APPLY TEMPLATE: set a real address if you run no social channels —
-  // the contact page renders it as a mailto link.
+    'Reverse Tower Defense Wiki is a fan-made community site. Not affiliated with or endorsed by ・Void Squad・ or Roblox.',
+  // Discord is the public contact channel. Leave contactEmail empty unless you add a mailbox.
   contactEmail: '',
   social: {
-    official: 'https://example.com/anvil-quest',
-    discord: 'https://discord.gg/example',
-    youtube: 'https://youtube.com/@example',
-    twitter: 'https://twitter.com/example',
-    reddit: 'https://reddit.com/r/anvilquest',
+    official: 'https://www.roblox.com/games/97517793711454/Reverse-Tower-Defense',
+    discord: 'https://discord.gg/kTPtMcxMu5',
   },
-  // 👉 APPLY TEMPLATE: point these at the game's real canonical pages.
   sameAs: [
-    'https://example.com/anvil-quest',
-    'https://en.wikipedia.org/wiki/Anvil_Quest',
+    'https://www.roblox.com/games/97517793711454/Reverse-Tower-Defense',
+    'https://www.roblox.com/communities/14061029',
+    'https://discord.gg/kTPtMcxMu5',
   ],
   game: {
-    name: 'Anvil Quest',
+    name: 'Reverse Tower Defense',
     platform: 'Roblox',
-    developer: 'Forge Studios',
-    genre: 'Fantasy RPG',
-    releaseDate: '2026-01-15',
+    developer: '・Void Squad・',
+    genre: 'Tower Defense',
+    releaseDate: '2026-12-01',
   },
-  // hero.webp is 1200×630 (the recommended OG share aspect ratio).
+  // og:image dims of the SHIPPED hero.webp — if you replace public/images/hero.webp,
+  // update these in src/config/site.ts to match (wrong dims mis-crop share cards).
   ogImageWidth: 1200,
   ogImageHeight: 630,
 };

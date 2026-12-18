@@ -193,7 +193,8 @@ describe('codes page ↔ home highlights consistency', () => {
     // Check 1 — canonical page only: home highlights mirror its active set.
     it.skipIf(!canonical)(`${locale}: home badge-list highlights mirror the all-codes page active set`, () => {
       const active = activeCodes(frontmatterOf(readFileSync(canonical!, 'utf8')));
-      expect(active.length, 'codes page should have at least one active code').toBeGreaterThan(0);
+      // Empty is valid: a game with zero verified codes must mirror an empty
+      // highlight list. A non-empty active set still has to match both ways.
       expect(highlightLabels(locale).sort()).toEqual([...active].sort());
     });
 

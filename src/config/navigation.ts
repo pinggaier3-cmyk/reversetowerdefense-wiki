@@ -51,9 +51,7 @@ export const CONTENT_TYPES: string[] = NAVIGATION_CONFIG.map((n) => n.key);
  * schema's legal-category enum derives from LEGAL_CONTENT_TYPES below, and
  * the recipe-hub preset registry references the same keys.
  */
-export const PRESET_ONLY_CATEGORIES: NavigationItem[] = [
-  { key: 'recipes', path: '/recipes', icon: 'lucide:cake', isContentType: true },
-];
+export const PRESET_ONLY_CATEGORIES: NavigationItem[] = [];
 
 /**
  * Every legal frontmatter category = game-wiki menu keys ∪ preset-only keys.

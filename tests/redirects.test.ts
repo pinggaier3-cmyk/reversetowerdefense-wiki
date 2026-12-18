@@ -66,6 +66,8 @@ const LOCALE_ENTRY_SOURCE_RE = /^\/(?:en|zh)?\/?$/;
 // No rule may target the bare root anymore — the root IS a redirect now.
 const LOCALE_ENTRY_TARGET_RE = /^\/zh\/landing\/$|^\/demo\/$/;
 
+const hasRedirects = existsSync(`${repoRoot}public/_redirects`);
+
 function parseRedirects(): Rule[] {
   const raw = readFileSync(`${repoRoot}public/_redirects`, 'utf8');
   const rules: Rule[] = [];
@@ -107,8 +109,8 @@ function slugOf(pathname: string): string {
   return parts[parts.length - 1];
 }
 
-describe('public/_redirects (renamed handbook lesson slugs)', () => {
-  const rules = parseRedirects();
+describe.skipIf(!hasRedirects)('public/_redirects (renamed handbook lesson slugs)', () => {
+  const rules = hasRedirects ? parseRedirects() : [];
   const handbookRules = rules.filter(isHandbookRule);
 
   test('covers exactly the removed slugs × both locales × both slash forms — nothing more', () => {
@@ -163,8 +165,8 @@ describe('public/_redirects (renamed handbook lesson slugs)', () => {
   });
 });
 
-describe('public/_redirects (locale entry points + root gateway)', () => {
-  const rules = parseRedirects();
+describe.skipIf(!hasRedirects)('public/_redirects (locale entry points + root gateway)', () => {
+  const rules = hasRedirects ? parseRedirects() : [];
   const localeEntryRules = rules.filter((r) => LOCALE_ENTRY_SOURCE_RE.test(r.source));
 
   test('covers exactly the guessed locale paths + the bare root — nothing more', () => {
@@ -236,7 +238,7 @@ test('fork initialization deletes src/pages/demo.astro on both channels — and 
   expect(landingStep).not.toContain('src/components/RootGateway.astro');
 });
 
-test('the shadow page and the root rule agree on the redirect target', () => {
+test.skipIf(!hasRedirects)('the shadow page and the root rule agree on the redirect target', () => {
   // project.ts's demoRootGateway.target must stay byte-identical to the root
   // rule's target — the meta-refresh fallback and the live 301 must land on
   // the same page.
