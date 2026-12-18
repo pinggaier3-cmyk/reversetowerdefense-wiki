@@ -6,7 +6,7 @@
  * what actually gates CI through `pnpm test`). This CLI is the human-facing
  * red/green report for daily audits — same pattern as check-config.
  */
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { checkVersionConsistency } from './lib/check-versions';
@@ -16,9 +16,17 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 const read = (rel: string): string => readFileSync(join(root, rel), 'utf8');
 
+const packageJson = read('package.json');
+const landingSharedPath = join(root, 'src/config/landing-shared.ts');
+// Forks delete the landing layer. The version line then has nothing to drift
+// against, so the check uses package.json's version as that surface.
+const landingShared = existsSync(landingSharedPath)
+  ? read('src/config/landing-shared.ts')
+  : `export const PROJECT_VERSION = '${JSON.parse(packageJson).version}';`;
+
 const results = checkVersionConsistency({
-  packageJson: read('package.json'),
-  landingShared: read('src/config/landing-shared.ts'),
+  packageJson,
+  landingShared,
   changelog: read('CHANGELOG.md'),
   roadmap: read('docs/roadmap.md'),
   agents: read('AGENTS.md'),

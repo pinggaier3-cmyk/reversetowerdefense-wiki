@@ -1,11 +1,11 @@
 {
-  "name": "Anvil Quest Wiki",
-  "short_name": "AQ Wiki",
-  "description": "Complete Anvil Quest wiki with boss guides, codes, and tier lists.",
+  "name": "Reverse Tower Defense Wiki",
+  "short_name": "RTD Wiki",
+  "description": "Reverse Tower Defense wiki with codes status, a 26-unit tier list, Nightmare map guides, runes, crates, and Music Notes. Last verified December 18, 2026.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#f36716",
+  "theme_color": "#07b6d5",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",

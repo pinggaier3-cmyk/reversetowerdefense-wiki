@@ -1,24 +1,23 @@
 {
   "$schema": "../../docs/home.schema.json",
   "site": {
-    "name": "Anvil Quest Wiki",
-    "shortName": "AQ Wiki",
-    "description": "Complete Anvil Quest wiki with boss guides, tier lists, codes, item locations, and beginner tips. Every guide carries a last-verified date.",
-    "tagline": "Your forge for everything Anvil Quest",
-    "legalNotice": "Anvil Quest Wiki is a fan-made community site. Not affiliated with or endorsed by the game developer."
+    "name": "Reverse Tower Defense Wiki",
+    "shortName": "RTD Wiki",
+    "description": "Reverse Tower Defense wiki with codes status, a 26-unit tier list, Nightmare map guides, runes, crates, and Music Notes. Last verified December 18, 2026.",
+    "tagline": "Attack the towers. Break the base before energy runs out.",
+    "legalNotice": "Reverse Tower Defense Wiki is a fan-made community site. Not affiliated with or endorsed by Void Squad or Roblox."
   },
   "nav": {
     "home": "Home",
-    "bosses": "Bosses",
-    "guides": "Guides",
-    "items": "Items",
-    "codes": "Codes",
-    "recipes": "Recipes",
     "toggleTheme": "Toggle theme",
     "menu": "Menu",
     "close": "Close",
     "search": "Search",
-    "language": "Language"
+    "language": "Language",
+    "bosses": "Maps",
+    "guides": "Guides",
+    "items": "Items",
+    "codes": "Codes"
   },
   "search": {
     "placeholder": "Search the wiki...",
@@ -61,19 +60,19 @@
     "codesFaq": [
       {
         "question": "How do I redeem codes?",
-        "answer": "Open the game, click the settings gear in the top-right, paste your code into the Redeem Code field, and confirm. Codes are case-sensitive."
+        "answer": "No confirmed code box has been documented, and there are no verified codes to enter. Do not use roblox.com/redeem — that page is only for Roblox gift cards."
       },
       {
         "question": "Why do codes stop working?",
-        "answer": "Codes expire on a schedule set by the developer (usually monthly or tied to update milestones), and some are one-per-account. This page is re-tested regularly."
+        "answer": "As of December 18, 2026 there are no active or expired codes to test. Strings copied from other Roblox games, or from unverified lists, will not work here."
       },
       {
         "question": "How often are new codes released?",
-        "answer": "New codes typically arrive with each major game update. Bookmark this page and check back after every patch."
+        "answer": "A community report of the official Discord says the developers do not plan to add codes. This page is rechecked when the game updates. The confirmed free bonus is the group Gold reward."
       },
       {
         "question": "Do codes expire?",
-        "answer": "Yes — most codes have an expiry date, shown next to each code. Expired codes move to the expired table below."
+        "answer": "None have been released, so none have expired. If a real code is ever announced, it will be listed with a source and moved here when it stops working."
       }
     ],
     "possiblyOutdated": "This guide was last checked on",
@@ -139,289 +138,198 @@
   },
   "overview": {
     "bosses": {
-      "overviewTitle": "All Bosses",
-      "overviewDescription": "Complete strategy guides for every boss in Anvil Quest, including attack patterns, weaknesses, and recommended loadouts."
+      "overviewTitle": "Nightmare Maps",
+      "overviewDescription": "How to clear Grassland, Sands Of Eternity, and Shiverpeak on Nightmare, including Regrowth, Sandstorm, and Blizzard."
     },
     "guides": {
-      "overviewTitle": "All Guides",
-      "overviewDescription": "In-depth tutorials covering progression, crafting, combat mechanics, and advanced strategies for Anvil Quest."
+      "overviewTitle": "Guides",
+      "overviewDescription": "Beginner route, the 26-unit tier list, and every Music Note location, with sources and a last-verified date."
     },
     "items": {
-      "overviewTitle": "All Items",
-      "overviewDescription": "Comprehensive item database with locations, stats, rarity tiers, and crafting recipes."
+      "overviewTitle": "Runes and Crates",
+      "overviewDescription": "All 10 runes, Rune Crate costs, and what Grass, Sand, Ice, Potion, and Rune Crates are used for."
     },
     "codes": {
-      "overviewTitle": "All Codes",
-      "overviewDescription": "Active Anvil Quest codes for free coins, gems, and exclusive items. Verified daily."
-    },
-    "recipes": {
-      "overviewTitle": "All Recipes",
-      "overviewDescription": "Template demo recipes — swap in your own tested cooking."
+      "overviewTitle": "Codes and Free Rewards",
+      "overviewDescription": "Verified code status for December 2026, plus the group Gold bonus and other rewards that do not need a code."
     }
   },
   "home": {
     "meta": {
-      "title": "Anvil Quest Wiki - Complete Boss Guides, Codes & Tier Lists",
-      "description": "The most complete Anvil Quest wiki. Boss strategies, active codes, item locations, tier lists, and beginner guides. Every page shows when it was last verified."
-    },
-    "hero": {
-      "badge": "Fan-Made Community Wiki",
-      "title": "Anvil Quest Wiki",
-      "description": "Your complete guide to Anvil Quest. Boss strategies, active codes, item locations, tier lists, and everything you need to master the forge.",
-      "ctaPrimary": "Play Anvil Quest",
-      "ctaSecondary": "Browse Guides",
-      "videoId": ""
+      "title": "Reverse Tower Defense Wiki — Codes, Units, and Nightmare Maps",
+      "description": "Reverse Tower Defense wiki with codes status, a 26-unit tier list, Nightmare map guides, runes, crates, and Music Notes. Last verified December 18, 2026."
     },
     "updates": {
-      "title": "Recent Updates"
+      "title": "Recent updates"
+    },
+    "popular": {
+      "badge": "Start here",
+      "title": "Day-one guides",
+      "quickLinks": [
+        {
+          "label": "Codes status",
+          "href": "/codes/all-codes"
+        },
+        {
+          "label": "Beginner guide",
+          "href": "/guides/beginner-guide"
+        },
+        {
+          "label": "All 26 units",
+          "href": "/guides/unit-tier-list"
+        },
+        {
+          "label": "10 Music Notes",
+          "href": "/guides/music-notes-locations"
+        }
+      ]
+    },
+    "closingCta": {
+      "title": "Check the code status before you hunt for a string",
+      "description": "There are no verified codes as of December 18, 2026. The confirmed free bonus is the Void Squad group reward.",
+      "primary": "Read the codes page",
+      "secondary": "Join Discord"
+    },
+    "hero": {
+      "badge": "Fan-made wiki · verified Dec 18, 2026",
+      "title": "Reverse Tower Defense Wiki",
+      "description": "You attack the towers. This wiki tracks the code status, the 26 units, three Nightmare maps, runes, crates, and the 10 Music Notes.",
+      "ctaPrimary": "Play on Roblox",
+      "ctaSecondary": "Beginner guide",
+      "videoId": ""
     },
     "start": {
-      "badge": "Start Here",
-      "title": "Your Anvil Quest Journey",
+      "badge": "Quick start",
+      "title": "What to open first",
       "cards": [
         {
           "number": "1",
-          "title": "Beginner Guide",
-          "description": "New to Anvil Quest? Start here with the essential mechanics, controls, and your first hour walkthrough.",
+          "title": "Codes status",
+          "description": "Zero active codes, plus the group Gold bonus",
+          "icon": "lucide:gift",
+          "href": "/codes/all-codes"
+        },
+        {
+          "number": "2",
+          "title": "Beginner guide",
+          "description": "Energy, first squad, and map order",
           "icon": "lucide:book-open",
           "href": "/guides/beginner-guide"
         },
         {
-          "number": "2",
-          "title": "Active Codes",
-          "description": "Redeem the latest codes for free coins, gems, and exclusive cosmetic items.",
-          "icon": "lucide:gift",
-          "href": "/codes"
-        },
-        {
           "number": "3",
-          "title": "Boss Strategies",
-          "description": "Complete guides for every boss with attack patterns, weaknesses, and recommended loadouts.",
-          "icon": "lucide:swords",
-          "href": "/bosses"
+          "title": "Unit tier list",
+          "description": "All 26 units for campaign and Endless",
+          "icon": "lucide:bar-chart-3",
+          "href": "/guides/unit-tier-list"
         },
         {
           "number": "4",
-          "title": "Weapon Tier List",
-          "description": "Ranking every weapon from S to C based on DPS, utility, and synergy.",
-          "icon": "lucide:list-ordered",
-          "href": "/guides/weapon-tier-list"
-        }
-      ]
-    },
-    "popular": {
-      "badge": "Trending Now",
-      "title": "Most Read This Week",
-      "quickLinks": [
-        {
-          "label": "Emberfang Boss Guide",
-          "href": "/bosses/emberfang"
-        },
-        {
-          "label": "Best Weapons Tier List",
-          "href": "/guides/weapon-tier-list"
-        },
-        {
-          "label": "Beginner Guide",
-          "href": "/guides/beginner-guide"
-        },
-        {
-          "label": "All Active Codes",
-          "href": "/codes"
+          "title": "Music Notes",
+          "description": "All 10 colors and Bass Booster",
+          "icon": "lucide:music",
+          "href": "/guides/music-notes-locations"
         }
       ]
     },
     "explore": {
-      "title": "Explore the Wiki",
-      "description": "Everything you need, organized by category. Pick a topic and dive in.",
+      "title": "Explore",
+      "description": "The three walls players actually hit",
       "modules": [
         {
           "order": 1,
-          "name": "Anvil Quest Codes",
-          "description": "Active codes for free coins, gems, and exclusive items. Updated daily.",
-          "href": "/codes",
-          "displayType": "badge-list",
+          "name": "First session",
+          "description": "Do these before you spend Gold",
+          "href": "/guides/beginner-guide",
+          "displayType": "steps",
           "highlights": [
             {
-              "label": "ADVENT-2026",
-              "detail": "+250 Gold · expires Dec 25",
-              "badge": "Active"
+              "label": "1",
+              "detail": "Join the Void Squad group for +20% completion Gold"
             },
             {
-              "label": "ASHENKEEP",
-              "detail": "Ashen Keep cosmetic set",
-              "badge": "Active"
+              "label": "2",
+              "detail": "Clear Grassland, then spend Skill Points on energy and a second unit slot"
             },
             {
-              "label": "NEWPLAYER",
-              "detail": "Starter bundle (new accounts)",
-              "badge": "Active"
+              "label": "3",
+              "detail": "Craft Little Sun before you push Shiverpeak"
+            },
+            {
+              "label": "4",
+              "detail": "Collect 10 Music Notes, then craft Bass Booster"
             }
           ]
         },
         {
           "order": 2,
-          "name": "Boss Strategies",
-          "description": "Complete guides for every boss with attack patterns and weaknesses.",
-          "href": "/bosses",
+          "name": "Nightmare maps",
+          "description": "The modifier is the wall, not a boss fight",
+          "href": "/bosses/grassland-nightmare",
           "displayType": "labeled-cards",
           "highlights": [
             {
-              "label": "Emberfang",
-              "detail": "Frost warden, early-game gatekeeper"
+              "label": "Grassland",
+              "detail": "Regrowth heals towers 1% per second. Burst them."
             },
             {
-              "label": "Stormcaller",
-              "detail": "Fire titan, mid-game DPS check"
+              "label": "Sands",
+              "detail": "Sandstorm cuts move speed to 80%."
             },
             {
-              "label": "Voidking",
-              "detail": "Final boss, requires full prep"
+              "label": "Shiverpeak",
+              "detail": "Blizzard freezes units for 5 seconds."
+            },
+            {
+              "label": "Crates",
+              "detail": "Each world crate holds one Mythic boss unit."
             }
           ]
         },
         {
           "order": 3,
-          "name": "Progression Guides",
-          "description": "Leveling routes, class builds, and endgame preparation.",
-          "href": "/guides",
-          "displayType": "steps",
-          "highlights": [
-            {
-              "label": "1",
-              "detail": "Pick a starting class"
-            },
-            {
-              "label": "2",
-              "detail": "Clear the tutorial forge"
-            },
-            {
-              "label": "3",
-              "detail": "Unlock the Shattered Isles"
-            },
-            {
-              "label": "4",
-              "detail": "Defeat your first world boss"
-            }
-          ]
-        },
-        {
-          "order": 4,
-          "name": "Weapon Tier List",
-          "description": "Ranking every weapon from S to C based on DPS, utility, and synergy.",
-          "href": "/guides/weapon-tier-list",
+          "name": "Units players agree on",
+          "description": "No official ranking. This is the overlap across current lists.",
+          "href": "/guides/unit-tier-list",
           "displayType": "ranked-grid",
           "highlights": [
             {
               "label": "S",
-              "detail": "Voidforge Blade, Stormcaller"
+              "detail": "Bass Booster, Eye Of The Dune, Little Sun"
             },
             {
               "label": "A",
-              "detail": "Emberclaw, Frostpike"
+              "detail": "Snowy Squad, Urn Keeper, Winter's Edge, Aegis Of Frost"
             },
             {
               "label": "B",
-              "detail": "Ironwood Bow, Mace of Dawn"
-            },
-            {
-              "label": "C",
-              "detail": "Starter weapons"
-            }
-          ]
-        },
-        {
-          "order": 5,
-          "name": "Update History",
-          "description": "Major patches and events, newest first.",
-          "href": "/recent",
-          "displayType": "timeline",
-          "highlights": [
-            {
-              "label": "v2.5",
-              "detail": "New raid: Shadowforge released",
-              "badge": "Latest"
-            },
-            {
-              "label": "v2.4",
-              "detail": "Rebalanced all S-tier weapons"
-            },
-            {
-              "label": "v2.3",
-              "detail": "Added 3 new bosses"
-            },
-            {
-              "label": "v2.2",
-              "detail": "Launched season pass system"
-            }
-          ]
-        },
-        {
-          "order": 6,
-          "name": "Video Guides",
-          "description": "Watch the best Anvil Quest walkthroughs and boss fights.",
-          "href": "/guides",
-          "displayType": "video-grid",
-          "highlights": [
-            {
-              "title": "Beginner Walkthrough",
-              "youtubeId": "dQw4w9WgXcQ",
-              "duration": "12:34"
-            },
-            {
-              "title": "All Bosses Ranked",
-              "youtubeId": "aaaaaaaaaaa",
-              "duration": "18:42"
-            },
-            {
-              "title": "Speedrun Guide",
-              "youtubeId": "bbbbbbbbbbb",
-              "duration": "25:10"
-            },
-            {
-              "title": "Hidden Secrets",
-              "youtubeId": "ccccccccccc",
-              "duration": "9:15"
+              "detail": "Early tanks: Rocky, Knight, then Monolith"
             }
           ]
         }
       ]
     },
     "faq": {
-      "title": "Frequently Asked Questions",
-      "description": "Quick answers to the most common questions about Anvil Quest.",
+      "title": "FAQ",
+      "description": "Checked against the Roblox games API and public guides on December 18, 2026.",
       "items": [
         {
-          "question": "What is Anvil Quest?",
-          "answer": "Anvil Quest is a fantasy RPG on Roblox where you play as a blacksmith apprentice forging weapons and battling bosses across the Shattered Isles. It launched in January 2026 and has over 12 million visits."
+          "question": "Are there any working codes?",
+          "answer": "No. Active codes and expired codes are both zero. Join the Void Squad group for +20% Gold from completion rewards instead."
         },
         {
-          "question": "Which class should beginners pick in Anvil Quest?",
-          "answer": "Warrior is the most beginner-friendly class thanks to high HP and simple mechanics. Once you understand the game, Rogue offers the highest damage output for experienced players."
+          "question": "What do I play first?",
+          "answer": "Grassland, in order: Chill, Uneasy, Intense, then Nightmare. Nightmare Regrowth unlocks Sands Of Eternity."
         },
         {
-          "question": "How do I redeem codes in Anvil Quest?",
-          "answer": "Open the game, click the settings gear in the top-right, paste your code into the 'Redeem Code' field, and hit confirm. Codes are case-sensitive."
-        },
-        {
-          "question": "Is Anvil Quest free to play?",
-          "answer": "Yes, Anvil Quest is completely free on Roblox. There are optional cosmetic microtransactions, but they do not affect gameplay balance."
-        },
-        {
-          "question": "How often does Anvil Quest update?",
-          "answer": "Forge Studios releases major content updates roughly every two weeks, with smaller hotfixes in between. New bosses and codes are typically added with each major patch."
+          "question": "Which unit should I craft first?",
+          "answer": "Little Sun, for 250 Ancient Echo, before Shiverpeak. Its Warmth aura is the documented answer to the Blizzard freeze."
         }
       ]
-    },
-    "closingCta": {
-      "title": "Ready to Master the Forge?",
-      "description": "Bookmark this wiki and check back daily for new codes, boss guides, and tier list updates.",
-      "primary": "Play Anvil Quest",
-      "secondary": "Join Our Discord"
     }
   },
   "footer": {
-    "playGame": "Play Anvil Quest",
+    "playGame": "Play Reverse Tower Defense",
     "officialDiscord": "Official Discord",
     "officialYoutube": "Official YouTube",
     "officialTwitter": "Official Twitter",
@@ -432,7 +340,7 @@
     "termsOfService": "Terms of Service",
     "copyright": "Copyright",
     "contact": "Contact",
-    "copyrightText": "© 2026 Anvil Quest Wiki. Fan-made, not affiliated with Forge Studios.",
+    "copyrightText": "© 2026 Reverse Tower Defense Wiki. All rights reserved.",
     "community": "Community",
     "legal": "Legal"
   }

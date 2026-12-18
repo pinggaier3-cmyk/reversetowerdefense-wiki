@@ -14,7 +14,7 @@ import {
   checkVersionConsistency,
   type VersionCheckInputs,
 } from '../scripts/lib/check-versions';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const ROOT = join(__dirname, '..');
@@ -111,7 +111,9 @@ describe('live repo wiring (the actual gate)', () => {
   test('all real sync surfaces are consistent today', () => {
     const checks = checkVersionConsistency({
       packageJson: read('package.json'),
-      landingShared: read('src/config/landing-shared.ts'),
+      landingShared: existsSync(join(ROOT, 'src/config/landing-shared.ts'))
+        ? read('src/config/landing-shared.ts')
+        : `export const PROJECT_VERSION = '${JSON.parse(read('package.json')).version}';`,
       changelog: read('CHANGELOG.md'),
       roadmap: read('docs/roadmap.md'),
       agents: read('AGENTS.md'),
