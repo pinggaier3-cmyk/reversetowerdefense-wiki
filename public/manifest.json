@@ -1,7 +1,7 @@
 {
   "name": "Reverse Tower Defense Wiki",
   "short_name": "RTD Wiki",
-  "description": "Reverse Tower Defense wiki with codes status, a 26-unit tier list, Nightmare map guides, runes, crates, and Music Notes. Last verified December 18, 2026.",
+  "description": "Reverse Tower Defense Wiki with the 26-unit tier list, Nightmare map guides, runes, crates, and Music Notes. Last verified December 18, 2026.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",

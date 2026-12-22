@@ -3,7 +3,7 @@
   "site": {
     "name": "Reverse Tower Defense Wiki",
     "shortName": "RTD Wiki",
-    "description": "Reverse Tower Defense wiki with codes status, a 26-unit tier list, Nightmare map guides, runes, crates, and Music Notes. Last verified December 18, 2026.",
+    "description": "Reverse Tower Defense Wiki with the 26-unit tier list, Nightmare map guides, runes, crates, and Music Notes. Last verified December 18, 2026.",
     "tagline": "Attack the towers. Break the base before energy runs out.",
     "legalNotice": "Reverse Tower Defense Wiki is a fan-made community site. Not affiliated with or endorsed by Void Squad or Roblox."
   },
@@ -150,14 +150,14 @@
       "overviewDescription": "All 10 runes, Rune Crate costs, and what Grass, Sand, Ice, Potion, and Rune Crates are used for."
     },
     "codes": {
-      "overviewTitle": "Codes and Free Rewards",
-      "overviewDescription": "Verified code status for December 2026, plus the group Gold bonus and other rewards that do not need a code."
+      "overviewTitle": "Reverse Tower Defense Codes (December 2026) — Working Codes & Rewards",
+      "overviewDescription": "Reverse Tower Defense codes and Reverse TD codes for December 2026: current working-code status, free rewards, and the group Gold bonus."
     }
   },
   "home": {
     "meta": {
-      "title": "Reverse Tower Defense Wiki — Codes, Units, and Nightmare Maps",
-      "description": "Reverse Tower Defense wiki with codes status, a 26-unit tier list, Nightmare map guides, runes, crates, and Music Notes. Last verified December 18, 2026."
+      "title": "Reverse Tower Defense Wiki — Units, Tier List & Guides",
+      "description": "Reverse Tower Defense Wiki with the 26-unit tier list, Nightmare map guides, runes, crates, and Music Notes. Last verified December 18, 2026."
     },
     "updates": {
       "title": "Recent updates"
@@ -167,8 +167,8 @@
       "title": "Day-one guides",
       "quickLinks": [
         {
-          "label": "Codes status",
-          "href": "/codes/all-codes"
+          "label": "Working Reverse Tower Defense Codes",
+          "href": "/codes/"
         },
         {
           "label": "Beginner guide",
@@ -185,15 +185,15 @@
       ]
     },
     "closingCta": {
-      "title": "Check the code status before you hunt for a string",
+      "title": "Check Reverse Tower Defense codes before you hunt for a string",
       "description": "There are no verified codes as of December 18, 2026. The confirmed free bonus is the Void Squad group reward.",
-      "primary": "Read the codes page",
+      "primary": "Working Reverse Tower Defense Codes",
       "secondary": "Join Discord"
     },
     "hero": {
       "badge": "Fan-made wiki · verified Dec 18, 2026",
       "title": "Reverse Tower Defense Wiki",
-      "description": "You attack the towers. This wiki tracks the code status, the 26 units, three Nightmare maps, runes, crates, and the 10 Music Notes.",
+      "description": "You attack the towers. This wiki tracks the 26 units, the tier list, three Nightmare maps, runes, crates, and the 10 Music Notes.",
       "ctaPrimary": "Play on Roblox",
       "ctaSecondary": "Beginner guide",
       "videoId": ""
@@ -204,10 +204,10 @@
       "cards": [
         {
           "number": "1",
-          "title": "Codes status",
-          "description": "Zero active codes, plus the group Gold bonus",
+          "title": "Working Reverse Tower Defense Codes",
+          "description": "December 2026 status, plus the group Gold bonus",
           "icon": "lucide:gift",
-          "href": "/codes/all-codes"
+          "href": "/codes/"
         },
         {
           "number": "2",
@@ -234,10 +234,31 @@
     },
     "explore": {
       "title": "Explore",
-      "description": "The three walls players actually hit",
+      "description": "Codes status, first-session steps, Nightmare maps, and the units players agree on",
       "modules": [
         {
           "order": 1,
+          "name": "Working Reverse Tower Defense Codes",
+          "description": "December 2026 Reverse TD codes status and free rewards",
+          "href": "/codes/",
+          "displayType": "labeled-cards",
+          "highlights": [
+            {
+              "label": "Status",
+              "detail": "No verified active or expired codes as of December 18, 2026."
+            },
+            {
+              "label": "Group Gold",
+              "detail": "Join Void Squad for +20% completion Gold. No code needed."
+            },
+            {
+              "label": "Reverse TD",
+              "detail": "Same game. Use this hub for Reverse TD codes, not other titles."
+            }
+          ]
+        },
+        {
+          "order": 2,
           "name": "First session",
           "description": "Do these before you spend Gold",
           "href": "/guides/beginner-guide",
@@ -262,7 +283,7 @@
           ]
         },
         {
-          "order": 2,
+          "order": 3,
           "name": "Nightmare maps",
           "description": "The modifier is the wall, not a boss fight",
           "href": "/bosses/grassland-nightmare",
@@ -287,7 +308,7 @@
           ]
         },
         {
-          "order": 3,
+          "order": 4,
           "name": "Units players agree on",
           "description": "No official ranking. This is the overlap across current lists.",
           "href": "/guides/unit-tier-list",

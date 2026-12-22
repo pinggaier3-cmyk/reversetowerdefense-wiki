@@ -282,12 +282,7 @@ function trendingLabel(link: QuickLink): string {
           <h2 class="text-2xl font-bold md:text-3xl">{closingCta.title}</h2>
           <p class="mx-auto mt-2 max-w-xl text-muted-foreground">{closingCta.description}</p>
           <div class="mt-6 flex justify-center gap-3">
-            <a
-              href={site.social.official}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn-primary"
-            >
+            <a href={listPath('codes', locale)} class="btn-primary">
               {closingCta.primary}
             </a>
             {closingCta.secondary && site.social.discord && (
