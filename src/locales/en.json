@@ -3,7 +3,7 @@
   "site": {
     "name": "Reverse Tower Defense Wiki",
     "shortName": "RTD Wiki",
-    "description": "Reverse Tower Defense Wiki with the 26-unit tier list, Nightmare map guides, runes, crates, and Music Notes. Last verified December 18, 2026.",
+    "description": "Reverse Tower Defense Wiki with the unit tier list, Nightmare map guides including Undead Fields, runes, crates, and Music Notes. Last verified December 23, 2026.",
     "tagline": "Attack the towers. Break the base before energy runs out.",
     "legalNotice": "Reverse Tower Defense Wiki is a fan-made community site. Not affiliated with or endorsed by Void Squad or Roblox."
   },
@@ -64,7 +64,7 @@
       },
       {
         "question": "Why do codes stop working?",
-        "answer": "As of December 18, 2026 there are no active or expired codes to test. Strings copied from other Roblox games, or from unverified lists, will not work here."
+        "answer": "As of December 23, 2026 there are no active or expired codes to test. The Undead Fields update did not add a code. Strings copied from other Roblox games, or from unverified lists, will not work here."
       },
       {
         "question": "How often are new codes released?",
@@ -139,15 +139,15 @@
   "overview": {
     "bosses": {
       "overviewTitle": "Nightmare Maps",
-      "overviewDescription": "How to clear Grassland, Sands Of Eternity, and Shiverpeak on Nightmare, including Regrowth, Sandstorm, and Blizzard."
+      "overviewDescription": "How to clear Grassland, Sands Of Eternity, Shiverpeak, and Undead Fields on Nightmare, including Regrowth, Sandstorm, Blizzard, and reported Ghost Towers."
     },
     "guides": {
       "overviewTitle": "Guides",
-      "overviewDescription": "Beginner route, the 26-unit tier list, and every Music Note location, with sources and a last-verified date."
+      "overviewDescription": "Beginner route, the unit tier list, and every Music Note location, with sources and a last-verified date."
     },
     "items": {
       "overviewTitle": "Runes and Crates",
-      "overviewDescription": "All 10 runes, Rune Crate costs, and what Grass, Sand, Ice, Potion, and Rune Crates are used for."
+      "overviewDescription": "All 10 runes, Rune Crate costs, and what Grass, Sand, Ice, Crypt, Potion, and Rune Crates are used for."
     },
     "codes": {
       "overviewTitle": "Reverse Tower Defense Codes (December 2026) — Working Codes & Rewards",
@@ -157,7 +157,7 @@
   "home": {
     "meta": {
       "title": "Reverse Tower Defense Wiki — Units, Tier List & Guides",
-      "description": "Reverse Tower Defense Wiki with the 26-unit tier list, Nightmare map guides, runes, crates, and Music Notes. Last verified December 18, 2026."
+      "description": "Reverse Tower Defense Wiki with the unit tier list, Nightmare map guides including Undead Fields, runes, crates, and Music Notes. Last verified December 23, 2026."
     },
     "updates": {
       "title": "Recent updates"
@@ -175,7 +175,7 @@
           "href": "/guides/beginner-guide"
         },
         {
-          "label": "All 26 units",
+          "label": "Unit tier list",
           "href": "/guides/unit-tier-list"
         },
         {
@@ -186,14 +186,14 @@
     },
     "closingCta": {
       "title": "Check Reverse Tower Defense codes before you hunt for a string",
-      "description": "There are no verified codes as of December 18, 2026. The confirmed free bonus is the Void Squad group reward.",
+      "description": "There are no verified codes as of December 23, 2026. The confirmed free bonus is the Void Squad group reward.",
       "primary": "Working Reverse Tower Defense Codes",
       "secondary": "Join Discord"
     },
     "hero": {
-      "badge": "Fan-made wiki · verified Dec 18, 2026",
+      "badge": "Fan-made wiki · verified Dec 23, 2026",
       "title": "Reverse Tower Defense Wiki",
-      "description": "You attack the towers. This wiki tracks the 26 units, the tier list, three Nightmare maps, runes, crates, and the 10 Music Notes.",
+      "description": "You attack the towers. This wiki tracks the units, the tier list, four Nightmare maps, runes, crates, and the 10 Music Notes.",
       "ctaPrimary": "Play on Roblox",
       "ctaSecondary": "Beginner guide",
       "videoId": ""
@@ -219,7 +219,7 @@
         {
           "number": "3",
           "title": "Unit tier list",
-          "description": "All 26 units for campaign and Endless",
+          "description": "Launch units ranked, plus Undead Fields names",
           "icon": "lucide:bar-chart-3",
           "href": "/guides/unit-tier-list"
         },
@@ -245,7 +245,7 @@
           "highlights": [
             {
               "label": "Status",
-              "detail": "No verified active or expired codes as of December 18, 2026."
+              "detail": "No verified active or expired codes as of December 23, 2026."
             },
             {
               "label": "Group Gold",
@@ -302,8 +302,8 @@
               "detail": "Blizzard freezes units for 5 seconds."
             },
             {
-              "label": "Crates",
-              "detail": "Each world crate holds one Mythic boss unit."
+              "label": "Undead Fields",
+              "detail": "Reported Ghost Towers return after they break."
             }
           ]
         },
@@ -332,7 +332,7 @@
     },
     "faq": {
       "title": "FAQ",
-      "description": "Checked against the Roblox games API and public guides on December 18, 2026.",
+      "description": "Checked against the Roblox games API and public guides on December 23, 2026.",
       "items": [
         {
           "question": "Are there any working codes?",
@@ -340,7 +340,7 @@
         },
         {
           "question": "What do I play first?",
-          "answer": "Grassland, in order: Chill, Uneasy, Intense, then Nightmare. Nightmare Regrowth unlocks Sands Of Eternity."
+          "answer": "Grassland, in order: Chill, Uneasy, Intense, then Nightmare. Nightmare Regrowth unlocks Sands Of Eternity. After Shiverpeak, a community page reports Undead Fields as the fourth map."
         },
         {
           "question": "Which unit should I craft first?",

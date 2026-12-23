@@ -72,7 +72,7 @@ export interface SiteConfig {
 export const site: SiteConfig = {
   name: 'Reverse Tower Defense Wiki',
   shortName: 'RTD Wiki',
-  description: 'Reverse Tower Defense Wiki with the 26-unit tier list, Nightmare map guides, runes, crates, and Music Notes. Last verified December 18, 2026.',
+  description: 'Reverse Tower Defense Wiki with the unit tier list, Nightmare map guides including Undead Fields, runes, crates, and Music Notes. Last verified December 23, 2026.',
   domain: 'reversetowerdefense.online',
   tagline: 'Attack the towers. Break the base before energy runs out.',
   legalNotice:

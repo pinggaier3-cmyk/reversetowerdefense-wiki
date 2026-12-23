@@ -1,9 +1,9 @@
 # Reverse Tower Defense — 事实来源表（facts.md）
 
-- 游戏：**[RELEASE] Reverse Tower Defense**（Roblox，开发者 ・Void Squad・）
-- 抓取日期：**2026-12-18**（所有条目均为当日抓取，除非另注）
+- 游戏：**[NOW] Reverse Tower Defense**（Roblox，开发者 ・Void Squad・；2026-12-18 抓取时标题为 `[RELEASE] Reverse Tower Defense`）
+- 抓取日期：**2026-12-23**（Undead Fields 更新复核；2026-12-18 首轮条目保留并在表内标注日期）
 - 原则：只收录能在来源页面上直接看到的内容；多源冲突的单独列在「冲突与待核实」；没有任何一条是推测补出来的。
-- 可信度标记：**官方** = Roblox 官方 API / 官方页面；**二手-多源** = 2 家以上攻略站一致；**二手-单源** = 只有 1 家攻略站；**转引** = 攻略站转述官方 Discord，本次未能直接查看 Discord 原文。
+- 可信度标记：**官方** = Roblox 官方 API / 官方页面；**二手-多源** = 2 家以上攻略站一致；**二手-单源** = 只有 1 家攻略站；**转引** = 攻略站转述官方 Discord，本次未能直接查看 Discord 原文。社区攻略站数值一律标 **[二手]**，不得写成官方数值。
 
 ---
 
@@ -14,16 +14,16 @@
 | Roblox 官页 | https://www.roblox.com/games/97517793711454/Reverse-Tower-Defense | Roblox | 官方 | 2026-12-18 |
 | Place ID | 97517793711454 | https://apis.roblox.com/universes/v1/places/97517793711454/universe | 官方 | 2026-12-18 |
 | Universe ID | 10780237328 | 同上 | 官方 | 2026-12-18 |
-| 当前标题 | `[RELEASE] Reverse Tower Defense` | https://games.roblox.com/v1/games?universeIds=10780237328 | 官方 | 2026-12-18 |
-| 开发者 | ・Void Squad・（群组，ID 14061029） | 同上 | 官方 | 2026-12-18 |
-| 群组主 | VoidWisp（Roblox 用户名 NotVoidWisp，userId 251425814） | https://groups.roblox.com/v1/groups/14061029 | 官方 | 2026-12-18 |
-| 群组成员数 | 37,765 | 同上 | 官方 | 2026-12-18 |
+| 当前标题 | `[NOW] Reverse Tower Defense`（2026-12-18 为 `[RELEASE] Reverse Tower Defense`） | https://games.roblox.com/v1/games?universeIds=10780237328 | 官方 | 2026-12-23 |
+| 开发者 | ・Void Squad・（群组，ID 14061029） | 同上 | 官方 | 2026-12-23 |
+| 群组主 | VoidWisp（Roblox 用户名 NotVoidWisp，userId 251425814） | https://groups.roblox.com/v1/groups/14061029 | 官方 | 2026-12-23 |
+| 群组成员数 | 88,900（2026-12-18 为 37,765） | 同上 | 官方 | 2026-12-23 |
 | 创建时间 | 2026-12-01T17:50:04Z（北京时间 2026-12-02 01:50） | games API | 官方 | 2026-12-18 |
-| 最近更新 | 2026-12-18T14:20:59Z（北京时间 2026-12-18 22:20） | games API | 官方 | 2026-12-18 |
-| 实时在线（CCU） | **27,565** | games API | 官方 | 2026-12-18 晚间 |
-| 总访问 | 7,185,139 | games API | 官方 | 2026-12-18 |
-| 收藏 | 26,811 | games API | 官方 | 2026-12-18 |
-| 好评率 | 8,792 赞 / 818 踩 = **91.5%** | https://games.roblox.com/v1/games/votes?universeIds=10780237328 | 官方 | 2026-12-18 |
+| 最近更新 | 2026-12-22T20:44:58.099Z（北京时间 2026-12-23 04:44） | games API | 官方 | 2026-12-23 |
+| 实时在线（CCU） | 任务核验快照 **43,052**（2026-12-18 为 27,565）。本轮复核 games API `playing` 为 43,048，实时值会跳动 | games API | 官方 | 2026-12-23 |
+| 总访问 | 任务核验快照 22,837,729（2026-12-18 为 7,185,139）。本轮复核 22,846,300 | games API | 官方 | 2026-12-23 |
+| 收藏 | 60,150（2026-12-18 为 26,811） | games API | 官方 | 2026-12-23 |
+| 好评率 | 22,440 赞 / 1,853 踩 ≈ **92.4%**（2026-12-18 为 8,792 / 818 = 91.5%） | https://games.roblox.com/v1/games/votes?universeIds=10780237328 | 官方 | 2026-12-23 |
 | 服务器人数上限 | 30 | games API | 官方 | 2026-12-18 |
 | 类型 | Strategy | games API | 官方 | 2026-12-18 |
 | 官方群组页 | https://www.roblox.com/communities/14061029 | Roblox | 官方 | 2026-12-18 |
@@ -31,7 +31,7 @@
 | 官方发布预告片 | https://www.youtube.com/watch?v=YSFMcW1i4HI （频道 VoidWisp，2026-12-01 上传，131,668 播放） | YouTube（yt-dlp 元数据） | 官方 | 2026-12-18 |
 
 ### 官方简介（原文）
-来源：games API，2026-12-18
+来源：games API，2026-12-23。正文与 2026-12-18 相同，末尾多了一行 `The towers have had it easy for too long. 💀`。
 
 > You've defended the base a thousand times. Now it's your turn to destroy it.
 >
@@ -45,11 +45,13 @@
 > 🔍 Discover secrets hidden around the lobby
 >
 > 💰 Join the ・Void Squad・ group for +20% Gold from completion rewards!
+>
+> The towers have had it easy for too long. 💀
 
 简介里**没有提到 codes**。
 
 ### 游戏通行证（Game Passes，官方 API）
-来源：https://apis.roblox.com/game-passes/v1/universes/10780237328/game-passes?passView=Full&pageSize=100 ，2026-12-18
+来源：https://apis.roblox.com/game-passes/v1/universes/10780237328/game-passes?passView=Full&pageSize=100 ，2026-12-23 复核仍为 5 个，价格与说明未变。
 
 | 通行证 | 价格（Robux） | 官方说明 |
 | --- | --- | --- |
@@ -62,27 +64,27 @@
 二手补充（treyexgaming 新手指南，二手-单源）：部分通行证也可用 Gold 购买（x2 Time Speed 100,000 Gold，其余 200,000 Gold），所有通行证可赠送。上线前建议进游戏核实。
 
 ### 徽章（Badges，官方 API，共 17 个）
-来源：https://badges.roblox.com/v1/universes/10780237328/badges?limit=100 ，2026-12-18
+来源：https://badges.roblox.com/v1/universes/10780237328/badges?limit=100 ，2026-12-23。总数仍为 17，与 2026-12-18 相同。Undead Fields 更新**没有**新增徽章。社区站写 Nightmare 通关给 **Gravedancer** 称号，该名称不在徽章 API 列表中。
 
 | 徽章 | 条件 | 累计获得 | 近 24h 获得 |
 | --- | --- | --- | --- |
-| Wildheart | Beat Grassland on Nightmare | 203,633 | 75,017 |
-| Dunewalker | Beat Sands Of Eternity on Nightmare | 50,975 | 23,694 |
-| Maestro | Collect all Music Notes | 26,778 | 11,895 |
-| Puppet | Choose Indecisive and Hopeless in Endless | 18,703 | 8,058 |
-| Icebreaker | Beat Shiverpeak on Nightmare | 16,156 | 8,064 |
-| Speedrunner | Win during wave 1 | 14,066 | 7,389 |
-| Aura Farmer | Win solo with only 1 unit spawned | 9,910 | 4,271 |
-| Just a Baby | Win without spawning units or using potions | 6,782 | 3,028 |
-| Rich! Millionaire! | Have 1,000,000 Gold | 2,149 | 1,071 |
-| Unstable | Reach 50 energy during a game | 1,135 | 483 |
-| Rising Star | Reach top 100 on any endless leaderboard | 805 | 74 |
-| Overgrown | Beat round 25 in Grassland Endless | 693 | 275 |
-| Juiced Up | Have 10 effects on one of your units at once | 201 | 80 |
-| Champion | Reach top 10 on any endless leaderboard | 144 | 15 |
-| Sun God | Beat round 25 in Sands Of Eternity Endless | 25 | 3 |
-| The One | Reach #1 on any endless leaderboard | 18 | 0 |
-| Cold Blooded | Beat round 25 in Shiverpeak Endless | 17 | 8 |
+| Wildheart | Beat Grassland on Nightmare | 580,335 | 70,374 |
+| Dunewalker | Beat Sands Of Eternity on Nightmare | 200,272 | 33,293 |
+| Maestro | Collect all Music Notes | 106,710 | 17,088 |
+| Icebreaker | Beat Shiverpeak on Nightmare | 89,423 | 21,041 |
+| Speedrunner | Win during wave 1 | 81,567 | 17,355 |
+| Puppet | Choose Indecisive and Hopeless in Endless | 69,000 | 12,689 |
+| Aura Farmer | Win solo with only 1 unit spawned | 38,131 | 6,388 |
+| Just a Baby | Win without spawning units or using potions | 32,939 | 6,297 |
+| Rich! Millionaire! | Have 1,000,000 Gold | 17,287 | 3,988 |
+| Unstable | Reach 50 energy during a game | 7,485 | 1,851 |
+| Overgrown | Beat round 25 in Grassland Endless | 7,224 | 3,330 |
+| Rising Star | Reach top 100 on any endless leaderboard | 5,078 | 3,934 |
+| Juiced Up | Have 10 effects on one of your units at once | 1,750 | 482 |
+| Champion | Reach top 10 on any endless leaderboard | 1,205 | 998 |
+| The One | Reach #1 on any endless leaderboard | 216 | 189 |
+| Sun God | Beat round 25 in Sands Of Eternity Endless | 177 | 57 |
+| Cold Blooded | Beat round 25 in Shiverpeak Endless | 50 | 1 |
 
 二手补充（treyexgaming，二手-单源）：称号还包括 Beginner（初始）、I Swear I Saw Him（在游戏里遇到开发者）、Bob's Buddy（加入群组）。
 
@@ -90,16 +92,20 @@
 
 ## 2. 兑换码（Codes）
 
-### 结论
+### 结论（2026-12-23 复核）
 - **Active Codes：0 个**（没有任何可核验的有效兑换码）
 - **Expired Codes：0 个**
+- Undead Fields 更新**没有**新增兑换码。
 - **待核查（不可写入 Active）**：`RETRO`、`FREETIX`、`NEW` —— 仅 RobloxTools.net 列为「Check（玩家报告，可能无效）」
-- **属于别的游戏、不要收录**：`69420`、`5164627` —— GamsGo 说明这是 *Reversed Tower Defense*（另一款 Roblox 游戏）里的保险箱谜题答案
+- **属于别的游戏、不要收录**：`69420`、`5164627` —— GamsGo 说明这是 *Reversed Tower Defense*（Place 97092209206472，另一款 Roblox 游戏）里的保险箱谜题答案
 
 ### 交叉核查表
 
 | 来源 | 日期 | 说法 |
 | --- | --- | --- |
+| Roblox 官方简介（games API） | 2026-12-23 | 未提 codes |
+| https://beebom.com/reverse-tower-defense-codes/ | 2026-12-22 | 0 codes；游戏目前没有兑换码系统 |
+| https://reversetd.com/codes/ | 2026-12-23 | 0 codes；写明 Undead Fields 更新没有带来任何码 |
 | Roblox 官方简介（games API） | 2026-12-18 | 未提 codes |
 | https://www.gamsgo.com/blog/reverse-tower-defense-codes | 2026-12-18 | 「There are no Reverse Tower Defense codes yet. Void Squad has not announced a single one, so none have expired either」 |
 | https://www.robloxtools.net/codes/reverse-tower-defense | 2026-12-17 | Active 0 / Check 3（RETRO、FREETIX、NEW，玩家报告）/ Expired 0；兑换入口位置未确认 |
@@ -132,6 +138,18 @@
 - 3FvufhzVm40 的标签是 toilettowerdefense / skibiditoilet，属于 *Reversed Tower Defense* 另一款游戏，不能作为本游戏的码来源。
 - 结论：YouTube 端没有可核验的活跃码。
 
+### Undead Fields 更新相关 YouTube（oEmbed 核验，2026-12-23）
+这些视频证明更新已上线、有人实机游玩。视频本身不是官方数值表。
+
+| 视频 | 频道 | oEmbed 标题 |
+| --- | --- | --- |
+| https://www.youtube.com/watch?v=uva0oJQCQc0 | Acercar2 | Undead Fields Nightmare Solo \| Reverse Tower Defense |
+| https://www.youtube.com/watch?v=azH5dNJMAAk | Mint | Exploring The NEW UNDEAD FIELDS Map! (Reverse Tower Defense) |
+| https://www.youtube.com/watch?v=hhXhe7UaZl8 | MeddysonTD | I Unlocked EVERY NEW UNIT in Reverse Tower Defense.. |
+| https://www.youtube.com/watch?v=_EIVEm7Houk | FactoryOfMyths | A Overview Of The Undead Fields Update In Reverse Tower Defense! |
+
+X 帖 https://x.com/BLOXG_/status/2135393118358778107 （@BLOXG_，2026-12-22T15:12:47Z）：「Undead Fields is live in Reverse Tower Defense」。这是社区账号，不是 Void Squad 官方号。帖内 CCU 数字不作为官方指标。
+
 ---
 
 ## 3. 核心机制与数据
@@ -143,8 +161,8 @@
 - 玩家等级来自**升级单位**（每次单位升级 100 EXP，每级需 250 EXP），每升一级得 1 技能点 SP。（treyexgaming，二手-单源）
 
 ### 3.2 地图与难度（treyexgaming 新手指南，2026-12-17，二手-单源，数值需进游戏复核）
-- 3 张地图：Grassland → Sands Of Eternity → Shiverpeak；每张 5 个难度：Chill、Uneasy、Intense、Nightmare、Endless。打过前一难度解锁下一难度；打过前一张图的 Nightmare 解锁下一张图。
-- 第 4 张图 **Undead Fields** 已预告（数据集转引 Discord #sneak-peeks，2026-12-14，标语「Not everyone rests in peace」，无单位与日期）。
+- 2026-12-18：3 张地图：Grassland → Sands Of Eternity → Shiverpeak；每张 5 个难度：Chill、Uneasy、Intense、Nightmare、Endless。打过前一难度解锁下一难度；打过前一张图的 Nightmare 解锁下一张图。
+- 第 4 张图 **Undead Fields** 曾于 2026-12-14 预告。2026-12-22 官方虚拟活动确认上线，详见第 6 节。
 
 | 地图 | 难度 | 推荐等级 | 通关奖励 |
 | --- | --- | --- | --- |
@@ -171,6 +189,7 @@
 | Grassland | Regrowth | 塔每秒回复 1% 生命 | treyexgaming |
 | Sands Of Eternity | Sandstorm | 我方单位移速降为 80% | treyexgaming |
 | Shiverpeak | Blizzard | 暴风雪把我方单位冻结 5 秒 | treyexgaming |
+| Undead Fields | Ghost Towers（Nightmare / Endless） | 被摧毁的塔变成无法选中的 Ghost Towers，伤害 10%、攻速减半 | [二手] reversetd.com/undead-fields/ |
 
 Endless：第五难度，地图 Nightmare 机制常驻；回合间投票选 Endless 修正卡；奖励逐回合增长，最高 10 倍。（treyexgaming，二手-单源）
 
@@ -247,7 +266,8 @@ Endless：第五难度，地图 Nightmare 机制常驻；回合间投票选 Endl
 | Bass Booster | 25,000 Gold + 10 种颜色音符各 1 |
 
 - Echo 来源：对应地图 Endless（每次 1–5）、摧毁塔；Merchant 每个 100 Gold 出售（库存 6–10）。
-- 药水：初始 1 个药水槽，Alchemy Expansion 最多 +2（每个 5,000 Gold）；Careful Use 25% 几率不消耗。Steel / Healing（Common，1,000 Gold）、Freezing / Enraged（Uncommon，1,500）、Spectral / Refreshing（Rare，2,000）、Precision / Energy（Epic，3,500）、Cloning / Cataclysm（Legendary，5,000）。
+- 药水（2026-12-17 二手）：初始 1 个药水槽，Alchemy Expansion 最多 +2（每个 5,000 Gold）；Careful Use 25% 几率不消耗。Steel / Healing（Common，1,000 Gold）、Freezing / Enraged（Uncommon，1,500）、Spectral / Refreshing（Rare，2,000）、Precision / Energy（Epic，3,500）、Cloning / Cataclysm（Legendary，5,000）。
+- 药水（2026-12-23 **[二手]** reversetd.com/undead-fields/）：**Cloning Potion 已移除**，替换为 Hijack Potion（最近的一座塔为你作战 60 秒）。Cataclysm Potion 改为直接命中造成 50% 最大生命，不再秒杀。
 
 ### 3.6 技能树（Skill Tree）
 来源：https://grindnstrat.com/reverse-tower-defense-skill-tree-guide/ （2026-12-17，二手-单源）
@@ -285,6 +305,7 @@ Endless：第五难度，地图 Nightmare 机制常驻；回合间投票选 Endl
 | 2026-12-09 | Divine Cross 每波护盾 5→3；Rebound 10%→20%；Endless 通关奖励加入 Echo（每回合最多 5，x2 Echo 通行证 10），箱子上限 20→50；新增技能树 In a Hurry（100,000 Gold） |
 | 2026-12-14 | 新增自动重进（Auto-rejoin；超过 20 分钟的 Endless 不适用）；预告 Undead Fields |
 | 2026-12-17 | Tornado 推力略降；Sands Of Eternity Endless 的 Desert Core 上限设为 3；Rebound 不再作用于 Main Base |
+| 2026-12-22 | 官方虚拟活动 Undead Fields 上线（见第 6 节）。玩法细节来自社区站，标 [二手] |
 
 ### 3.9 社区共识（Tier List）
 - 多家一致的顶层：**Bass Booster**、**Eye Of The Dune**、**Snowy Squad**，多数也把 **Little Sun** 放 S（0 费 + 防冻）。
@@ -339,3 +360,81 @@ Endless：第五难度，地图 Nightmare 机制常驻；回合间投票选 Endl
 4. 兑换码 UI 是否存在：来源互相矛盾，且当前没有码。
 5. 地图奖励、Nightmare 机制、技能树、符文、药水数值：多为单一攻略站，建议进游戏或看实机视频截图复核。
 6. 竞品首页数据过时：reversetowerdefensewiki.online 首页仍写「1.5M+ Visits / 5.2K+ Favorites」。
+7. Undead Fields 的等级、奖励、塔/单位数值、进化材料掉率：目前主要来自 reversetd.com 一家社区站，标 [二手-单源]。YouTube 视频与官方活动 API 只证明更新上线，不提供完整数值表。
+8. Crypt Crate 掉率（reversetd.com 写 Rare 约七箱一次、Reaper 约五十分之一）未写入站点正文，避免把单源掉率当成事实。
+9. 官方徽章 API 仍为 17 个，没有 Undead Fields 徽章。Gravedancer 按社区站记为称号。
+
+---
+
+## 6. Undead Fields 更新（2026-12-22 上线，2026-12-23 复核）
+
+### 6.1 官方虚拟活动（官方）
+来源：https://apis.roblox.com/virtual-events/v1/universes/10780237328/virtual-events?limit=25 ，2026-12-23
+
+| 项目 | 数据 |
+| --- | --- |
+| Event ID | 7795334246249398939 |
+| 标题 | `🪦 Undead Fields 🪦` |
+| 副标题 | `New map + more 🎉` |
+| 窗口 | 2026-12-22T15:00:43.43+00:00 至 2026-12-29T15:00:43.43+00:00（北京时间 2026-12-22 23:00 至 2026-12-29 23:00） |
+| 状态 | active |
+| Place / Universe | 97517793711454 / 10780237328 |
+| 主办 | ・Void Squad・（群组 14061029） |
+
+官方活动只确认「新地图 + 更多内容」。下面的解锁条件、奖励、单位数值全部来自社区站，标 **[二手]**。
+
+### 6.2 第 4 张地图 Undead Fields（[二手] https://reversetd.com/undead-fields/ ，2026-12-23）
+- 解锁：玩家等级 20 + Shiverpeak Nightmare 胜利。
+- Nightmare 胜利解锁 Endless 与 **Gravedancer** 称号。
+- Nightmare / Endless：被摧毁的塔变成无法选中的 **Ghost Towers**（10% Damage，攻速减半）。
+
+| 难度 | 推荐等级 | Gold | Crypt Crates |
+| --- | --- | --- | --- |
+| Chill | 35 | 400 | 1 |
+| Uneasy | 37 | 415 | 2 |
+| Intense | 39 | 430 | 4 |
+| Nightmare | 43 | 450 | 8 |
+| Endless | 43+ | 450–900 | 10–50 |
+
+同站 codes 页的 Undead Fields 奖励表与上表一致。
+
+### 6.3 新塔 / Main Base，Level 1（[二手] 同上）
+
+| 名称 | 数值 | 行为 |
+| --- | --- | --- |
+| Toxic Shroom | 500 Dmg，4s cd，20 range，30,000 HP | 连续射出 5 发 toxic spores |
+| Possessed Skull | 1,000 Dmg，20s cd，25 range，40,000 HP | 范围砸击 + 2 秒 Fear |
+| Grave | 50,000 HP，不攻击 | 每波结束后复活 1 座随机已摧毁的塔 |
+| Undying Crypt（Main Base） | 40,000 HP | 被摧毁后复活一次，附近 10 秒 Fear，召唤 4 个幽灵 Toxic Shroom |
+
+### 6.4 6 个 Crypt Crate 单位，Level 1（[二手] 同上）
+
+| 单位 | 稀有度 | 能量 | 数值 | 效果 |
+| --- | --- | --- | --- | --- |
+| Rotling | Common | 0 | 55 Dmg，70 HP | 每次攻击附加 2 Poisoned |
+| Ghosty | Uncommon | 2 | 80 Dmg，350 HP | 出场 10 秒 Ghost，15 range |
+| Plague Bringer | Rare | 5 | 55 Dmg，6,000 HP | 15 range 内范围毒云 |
+| Necromancer | Epic | 6 | 不攻击，1,450 HP | 复活 25 range 内死去的非 Boss 单位，伤害/生命减半 |
+| Reaper | Legendary | 8 | 1,550 Dmg，2,350 HP | 对生命低于 25% 的塔造成 x2 伤害 |
+| Grave Digger | Mythic Boss | Boss | 1,000 Dmg，6,000 HP | 目标打 3 下、附近塔打 2 下；挖出已摧毁的塔并转成 Undead Fields 单位；放置 Tombstone 生成 Ghosties |
+
+### 6.5 3 个合成单位，各 250 Death Echo（[二手] 同上）
+- Parasite：3 energy；对塔造成 2% 最大生命，附加 2 Infected，然后死亡。
+- Soul Harvester：5 energy，不攻击；全图收集最多 20 个死亡单位的灵魂，自身死亡时失去。
+- Hypno Shroom：6 energy；死亡或抵达塔时爆炸，催眠 10 range 内的塔 10 秒。
+- Death Echo 来源：Nightmare 塔、Endless（1–5）、Merchant（每个 160 Gold）。
+
+### 6.6 单位进化（[二手] 同上）
+3 个 Grassland 单位：满级 + 10 材料 + 1,000 Echo；伤害与生命 x2，并获得新能力，可切换回去。
+- Crimson Cultist（由 Essence Cultist）：10 Drain Shards；光束弹射另外 4 座塔，偷取附近塔 15% 生命作为 Barrier。
+- Spirit Of Rebirth（由 Spirit Of Hope）：10 Light Of Hope；开局 5 Shields，Bless 最前方单位。
+- Elderling（由 Sproutling）：种树，治疗路过单位并给 3 Shields。
+- 材料来源：Grassland Endless（每回合 0.1%–1%）、Well of Wishes、稀有 Merchant、Evo Crate（199 Robux）。
+
+### 6.7 Well of Wishes（[二手] 同上）
+新大厅岛屿：每小时可投入 1,000–500,000 Gold，换 Echoes、Potion Crates、Rune Crates 与进化材料。
+
+### 6.8 新技能与平衡（[二手] 同上）
+- 技能：First Strike、Blitz、Salvage、Sabotage、Second Phase、Golden Tower、Offline Rewards（最长 6 小时，可升级到 24 小时）。Strength 与 Vitality 上限升到 15 级。
+- 增强：Essence Cultist（Dmg 5→6，HP 680→800，Speed 8→10）、Eye Of The Dune（Dmg 20→25，HP 1,800→2,250）、Snowy Squad（HP 4,000→5,000）、Cryogen（Dmg 85→100）、Bass Booster（光环范围 20→25）、Barb/Knight/Rocky 移速加快、Mr Coin 攻击 15 range 内所有塔（生成间隔 8s→15s）。
+- 削弱/改动：Urn Keeper（5→3 Mummies）、Cataclysm Potion（直接命中 50% 最大生命，不再秒杀）、**Cloning Potion 移除**（换成 Hijack Potion：最近的塔为你作战 60 秒）、更新地图的单位升级 Gold 惩罚从 25% 提到 50%。
