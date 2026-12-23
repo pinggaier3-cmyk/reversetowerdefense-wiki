@@ -171,6 +171,10 @@
           "href": "/codes/"
         },
         {
+          "label": "Code status details",
+          "href": "/codes/all-codes/"
+        },
+        {
           "label": "Beginner guide",
           "href": "/guides/beginner-guide"
         },
