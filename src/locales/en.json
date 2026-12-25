@@ -3,7 +3,7 @@
   "site": {
     "name": "Reverse Tower Defense Wiki",
     "shortName": "RTD Wiki",
-    "description": "Reverse Tower Defense Wiki with the unit tier list, Nightmare map guides including Undead Fields, runes, crates, and Music Notes. Last verified December 23, 2026.",
+    "description": "Checked Reverse Tower Defense codes status, unit tier list, Nightmare boss guides, and all 10 Music Note locations. Last verified Dec 23, 2026.",
     "tagline": "Attack the towers. Break the base before energy runs out.",
     "legalNotice": "Reverse Tower Defense Wiki is a fan-made community site. Not affiliated with or endorsed by Void Squad or Roblox."
   },
@@ -143,7 +143,7 @@
     },
     "guides": {
       "overviewTitle": "Guides",
-      "overviewDescription": "Beginner route, the unit tier list, and every Music Note location, with sources and a last-verified date."
+      "overviewDescription": "Beginner route, the unit tier list, and exact lobby locations for all 10 Music Notes, with sources and a last-verified date."
     },
     "items": {
       "overviewTitle": "Runes and Crates",
@@ -156,8 +156,8 @@
   },
   "home": {
     "meta": {
-      "title": "Reverse Tower Defense Wiki — Units, Tier List & Guides",
-      "description": "Reverse Tower Defense Wiki with the unit tier list, Nightmare map guides including Undead Fields, runes, crates, and Music Notes. Last verified December 23, 2026."
+      "title": "Reverse Tower Defense Wiki: Codes, Units & Tier List",
+      "description": "Checked Reverse Tower Defense codes status, unit tier list, Nightmare boss guides, and all 10 Music Note locations. Last verified Dec 23, 2026."
     },
     "updates": {
       "title": "Recent updates"
@@ -176,15 +176,15 @@
         },
         {
           "label": "Beginner guide",
-          "href": "/guides/beginner-guide"
+          "href": "/guides/beginner-guide/"
         },
         {
           "label": "Unit tier list",
-          "href": "/guides/unit-tier-list"
+          "href": "/guides/unit-tier-list/"
         },
         {
-          "label": "10 Music Notes",
-          "href": "/guides/music-notes-locations"
+          "label": "10 Music Notes locations",
+          "href": "/guides/music-notes-locations/"
         }
       ]
     },
@@ -197,9 +197,12 @@
     "hero": {
       "badge": "Fan-made wiki · verified Dec 23, 2026",
       "title": "Reverse Tower Defense Wiki",
-      "description": "You attack the towers. This wiki tracks the units, the tier list, four Nightmare maps, runes, crates, and the 10 Music Notes.",
+      "description": "You attack the towers. Check Reverse Tower Defense codes, then use the unit tier list, Nightmare maps, and all 10 Music Note locations.",
       "ctaPrimary": "Play on Roblox",
-      "ctaSecondary": "Beginner guide",
+      "ctaSecondary": "Working codes",
+      "ctaSecondaryHref": "/codes/",
+      "ctaTertiary": "Music Notes locations",
+      "ctaTertiaryHref": "/guides/music-notes-locations/",
       "videoId": ""
     },
     "start": {
@@ -218,21 +221,21 @@
           "title": "Beginner guide",
           "description": "Energy, first squad, and map order",
           "icon": "lucide:book-open",
-          "href": "/guides/beginner-guide"
+          "href": "/guides/beginner-guide/"
         },
         {
           "number": "3",
           "title": "Unit tier list",
           "description": "Launch units ranked, plus Undead Fields names",
           "icon": "lucide:bar-chart-3",
-          "href": "/guides/unit-tier-list"
+          "href": "/guides/unit-tier-list/"
         },
         {
           "number": "4",
-          "title": "Music Notes",
-          "description": "All 10 colors and Bass Booster",
+          "title": "Music Notes locations",
+          "description": "Exact lobby spots for all 10 colors",
           "icon": "lucide:music",
-          "href": "/guides/music-notes-locations"
+          "href": "/guides/music-notes-locations/"
         }
       ]
     },
@@ -265,7 +268,7 @@
           "order": 2,
           "name": "First session",
           "description": "Do these before you spend Gold",
-          "href": "/guides/beginner-guide",
+          "href": "/guides/beginner-guide/",
           "displayType": "steps",
           "highlights": [
             {
@@ -290,7 +293,7 @@
           "order": 3,
           "name": "Nightmare maps",
           "description": "The modifier is the wall, not a boss fight",
-          "href": "/bosses/grassland-nightmare",
+          "href": "/bosses/grassland-nightmare/",
           "displayType": "labeled-cards",
           "highlights": [
             {
@@ -315,7 +318,7 @@
           "order": 4,
           "name": "Units players agree on",
           "description": "No official ranking. This is the overlap across current lists.",
-          "href": "/guides/unit-tier-list",
+          "href": "/guides/unit-tier-list/",
           "displayType": "ranked-grid",
           "highlights": [
             {
