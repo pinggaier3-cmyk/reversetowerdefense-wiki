@@ -12,8 +12,8 @@ import { type Locale } from '~/i18n/routing';
 import { getUi } from '~/i18n/ui';
 import { getEntriesByTag, localesForTag, parseEntryId, tagLabelFor } from '~/lib/content';
 import { pageTitle, simpleBreadcrumbJsonLd, urlListJsonLd } from '~/lib/seo';
-import { detailPath, homeUrl, tagPath, tagsPath } from '~/lib/url';
-import { siteUrl } from '~/config/site';
+import { detailPath, homeUrl, humanizeTag, tagPath, tagsPath } from '~/lib/url';
+import { site, siteUrl } from '~/config/site';
 
 interface Props {
   locale: Locale;
@@ -26,10 +26,16 @@ const nav = ui.nav;
 const shared = ui.shared;
 
 const label = await tagLabelFor(tagSlug, locale);
-const title = label ?? tagSlug;
-const description = `${title} — ${shared.allTags} · ${ui.site.tagline}`;
-
+const title = humanizeTag(label ?? tagSlug);
 const entries = await getEntriesByTag(tagSlug, locale);
+// Thin tag pages (0–1 articles) duplicate a single guide without adding a
+// hub. Keep them reachable, but ask Google not to index them. Multi-article
+// tags stay indexable and get a description built from the listed titles.
+const thinTag = entries.length <= 1;
+const listedTitles = entries.slice(0, 3).map((entry) => entry.data.title);
+const description = thinTag
+  ? `${title} on ${site.name}: ${entries[0]?.data.description ?? shared.tagsIndexDescription}`
+  : `${title} articles on ${site.name}: ${listedTitles.join('; ')}.`;
 // Tag pages don't fall back — only offer languages where the tag exists.
 const availableLocales = await localesForTag(tagSlug);
 
@@ -55,6 +61,8 @@ const jsonLd = [
   alternates={alternates}
   jsonLd={jsonLd}
   availableLocales={availableLocales}
+  noindex={thinTag}
+  noindexFollow={thinTag}
 >
   <div class="space-y-6">
     <header>

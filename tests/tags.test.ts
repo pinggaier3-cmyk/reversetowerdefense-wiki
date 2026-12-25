@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { videoObjectJsonLd, urlListJsonLd, imageObjectJsonLd } from '~/lib/seo';
-import { slugifyTag, tagPath, tagsPath, recentPath } from '~/lib/url';
+import { slugifyTag, humanizeTag, tagPath, tagsPath, recentPath } from '~/lib/url';
 
 describe('slugifyTag', () => {
   it('lowercases and hyphenates whitespace', () => {
@@ -21,6 +21,16 @@ describe('slugifyTag', () => {
   });
   it('is idempotent', () => {
     expect(slugifyTag(slugifyTag('Ash Warden'))).toBe(slugifyTag('Ash Warden'));
+  });
+});
+
+describe('humanizeTag', () => {
+  it('turns slug-like tags into title case labels', () => {
+    expect(humanizeTag('music-notes')).toBe('Music Notes');
+    expect(humanizeTag('skill-tree')).toBe('Skill Tree');
+  });
+  it('keeps already spaced labels readable', () => {
+    expect(humanizeTag('early game')).toBe('Early Game');
   });
 });
 

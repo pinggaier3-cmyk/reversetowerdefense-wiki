@@ -10,7 +10,7 @@ import { type Locale } from '~/i18n/routing';
 import { getUi } from '~/i18n/ui';
 import { getTagsWithCounts, slugifyTag } from '~/lib/content';
 import { pageTitle, simpleBreadcrumbJsonLd } from '~/lib/seo';
-import { homeUrl, tagPath, tagsPath } from '~/lib/url';
+import { homeUrl, humanizeTag, tagPath, tagsPath } from '~/lib/url';
 
 interface Props {
   locale: Locale;
@@ -71,7 +71,7 @@ const jsonLd = simpleBreadcrumbJsonLd({ pageLabel: title, path: tagsPath(locale)
               class="card inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-sm text-foreground"
             >
               <Icon name="lucide:hash" class="h-3.5 w-3.5" />
-              {tag}
+              {humanizeTag(tag)}
               <span class="text-xs text-muted-foreground">
                 {count} {shared.articlesCount}
               </span>

@@ -124,3 +124,15 @@ export function slugifyTag(tag: string): string {
   if (/[^a-z0-9-]/.test(folded)) return tag.trim();
   return folded;
 }
+
+/**
+ * Human-readable tag label for titles and headings. Slug-like tags
+ * (`music-notes`) become `Music Notes`; original labels with spaces keep
+ * their words and only get title case on ASCII tokens.
+ */
+export function humanizeTag(tag: string): string {
+  const spaced = tag.trim().replace(/[-_]+/g, ' ').replace(/\s+/g, ' ');
+  if (!spaced) return tag.trim();
+  if (/[^a-z0-9 ]/i.test(spaced)) return spaced;
+  return spaced.replace(/\b[a-z]/g, (ch) => ch.toUpperCase());
+}

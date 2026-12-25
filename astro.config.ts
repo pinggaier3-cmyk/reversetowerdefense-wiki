@@ -56,11 +56,28 @@ function extractFrontmatter(src: string): string {
   return src.replace(/^\uFEFF/, '').match(/^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/)?.[1] ?? '';
 }
 
+function parseFrontmatterTags(fm: string): string[] {
+  const inline = fm.match(/^tags:\s*\[(.*)\]\s*$/m)?.[1];
+  if (!inline) return [];
+  return Array.from(inline.matchAll(/['"]([^'"]+)['"]/g), (m) => m[1]).filter(Boolean);
+}
+
+/** Config-time twin of slugifyTag — `~/lib/url` pulls `~` aliases that do not exist yet. */
+function sitemapTagSlug(tag: string): string {
+  const folded = tag
+    .trim()
+    .toLowerCase()
+    .replace(/[\s_]+/g, '-');
+  if (/[^a-z0-9-]/.test(folded)) return tag.trim();
+  return folded;
+}
+
 function buildLastmodMap(
   noindexPaths: Set<string>,
   coverage: Map<string, Set<string>>,
   detailCoverage: Map<string, Set<string>>,
   categoryCoverage: Map<string, Set<string>>,
+  tagCounts: Map<string, Map<string, number>>,
 ): Map<string, string> {
   const map = new Map<string, string>();
   const base = path.resolve('./src/content/wiki');
@@ -132,6 +149,14 @@ function buildLastmodMap(
       catCov.add(loc);
       categoryCoverage.set(cat, catCov);
 
+      const localeTags = tagCounts.get(loc) ?? new Map<string, number>();
+      for (const tag of parseFrontmatterTags(fm)) {
+        const slug = sitemapTagSlug(tag);
+        if (!slug) continue;
+        localeTags.set(slug, (localeTags.get(slug) ?? 0) + 1);
+      }
+      tagCounts.set(loc, localeTags);
+
       // List pages: newest article in the category wins.
       const listPath = loc === defaultLocale ? `/${cat}` : `/${loc}/${cat}`;
       const existing = map.get(listPath);
@@ -160,6 +185,15 @@ function buildLastmodMap(
     for (const l of locales) {
       if (covered?.has(l)) continue;
       noindexPaths.add(l === defaultLocale ? `/${cat}` : `/${l}/${cat}`);
+    }
+  }
+
+  // Thin tag pages (0–1 articles) render noindex,follow and must leave the
+  // sitemap so Google is not invited to crawl duplicate one-article hubs.
+  for (const [loc, counts] of tagCounts) {
+    for (const [slug, count] of counts) {
+      if (count > 1) continue;
+      noindexPaths.add(loc === defaultLocale ? `/tags/${slug}` : `/${loc}/tags/${slug}`);
     }
   }
 
@@ -230,7 +264,14 @@ const noindexPaths = new Set<string>();
 const localeCoverage = new Map<string, Set<string>>();
 const detailCoverage = new Map<string, Set<string>>();
 const categoryCoverage = new Map<string, Set<string>>();
-const lastmodMap = buildLastmodMap(noindexPaths, localeCoverage, detailCoverage, categoryCoverage);
+const tagCounts = new Map<string, Map<string, number>>();
+const lastmodMap = buildLastmodMap(
+  noindexPaths,
+  localeCoverage,
+  detailCoverage,
+  categoryCoverage,
+  tagCounts,
+);
 
 /**
  * Article/list hreflang alternates that match the page-level <head> truth.

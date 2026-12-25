@@ -377,8 +377,22 @@ const jsonLd = [
       </section>
     )}
 
+    {/* Mobile TOC (collapsible) — desktop TOC is sticky in the sidebar area */}
+    <div class="mt-6 lg:hidden">
+      <TableOfContents headings={headings} heading={shared.onThisPage} />
+    </div>
+
+    {/* Body */}
+    <div
+      class="prose prose-lg mt-8 max-w-none dark:prose-invert prose-headings:scroll-mt-20 prose-a:text-nav"
+      data-pagefind-body
+    >
+      <Content />
+    </div>
+
     {/* Visible per-article FAQ (frontmatter `faq`) — same strings feed the
-        merged FAQPage JSON-LD above. Native <details>, zero JS. */}
+        merged FAQPage JSON-LD above. Native <details>, zero JS. Rendered
+        after the body so a guide checklist can sit at the top of the article. */}
     {articleFaqItems.length > 0 && (
       <section class="mt-8 not-prose" aria-label={faqTitle}>
         <h2 class="text-xl font-bold">{faqTitle}</h2>
@@ -397,19 +411,6 @@ const jsonLd = [
         </div>
       </section>
     )}
-
-    {/* Mobile TOC (collapsible) — desktop TOC is sticky in the sidebar area */}
-    <div class="mt-6 lg:hidden">
-      <TableOfContents headings={headings} heading={shared.onThisPage} />
-    </div>
-
-    {/* Body */}
-    <div
-      class="prose prose-lg mt-8 max-w-none dark:prose-invert prose-headings:scroll-mt-20 prose-a:text-nav"
-      data-pagefind-body
-    >
-      <Content />
-    </div>
 
     {/* Fallback videos — only IDs NOT inlined in the body via <Video/>.
         Inline <Video> is the preferred placement; this bottom section is a
