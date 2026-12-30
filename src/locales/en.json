@@ -3,7 +3,7 @@
   "site": {
     "name": "Reverse Tower Defense Wiki",
     "shortName": "RTD Wiki",
-    "description": "Checked Reverse Tower Defense codes status, unit tier list, Nightmare boss guides, and all 10 Music Note locations. Last verified Dec 23, 2026.",
+    "description": "Checked Reverse Tower Defense codes status, Christmas Snowball farming, unit tier list, Nightmare maps, and all 10 Music Note locations. Last verified Dec 30, 2026.",
     "tagline": "Attack the towers. Break the base before energy runs out.",
     "legalNotice": "Reverse Tower Defense Wiki is a fan-made community site. Not affiliated with or endorsed by Void Squad or Roblox."
   },
@@ -64,11 +64,11 @@
       },
       {
         "question": "Why do codes stop working?",
-        "answer": "As of December 23, 2026 there are no active or expired codes to test. The Undead Fields update did not add a code. Strings copied from other Roblox games, or from unverified lists, will not work here."
+        "answer": "As of December 30, 2026 there are no active or expired codes to test. The Mini Christmas update did not add a code. Strings copied from other Roblox games, or from unverified lists, will not work here."
       },
       {
         "question": "How often are new codes released?",
-        "answer": "A community report of the official Discord says the developers do not plan to add codes. This page is rechecked when the game updates. The confirmed free bonus is the group Gold reward."
+        "answer": "A community report of the official Discord says the developers do not plan to add codes. This page is rechecked when the game updates. Confirmed free rewards are the group Gold bonus and, during the Christmas event, 10 daily lobby gifts."
       },
       {
         "question": "Do codes expire?",
@@ -143,7 +143,7 @@
     },
     "guides": {
       "overviewTitle": "Guides",
-      "overviewDescription": "Beginner route, the unit tier list, and exact lobby locations for all 10 Music Notes, with sources and a last-verified date."
+      "overviewDescription": "Beginner route, the unit tier list, Music Note locations, and the Mini Christmas Snowball and gift guide, with sources and a last-verified date."
     },
     "items": {
       "overviewTitle": "Runes and Crates",
@@ -151,13 +151,13 @@
     },
     "codes": {
       "overviewTitle": "Reverse Tower Defense Codes (December 2026) — Working Codes & Rewards",
-      "overviewDescription": "Reverse Tower Defense codes and Reverse TD codes for December 2026: current working-code status, free rewards, and the group Gold bonus."
+      "overviewDescription": "Reverse Tower Defense codes and Reverse TD codes for December 2026: current working-code status, free rewards, daily Christmas gifts, and the group Gold bonus."
     }
   },
   "home": {
     "meta": {
       "title": "Reverse Tower Defense Wiki: Codes, Units & Tier List",
-      "description": "Checked Reverse Tower Defense codes status, unit tier list, Nightmare boss guides, and all 10 Music Note locations. Last verified Dec 23, 2026."
+      "description": "Checked Reverse Tower Defense codes status, Christmas Snowball farming, unit tier list, Nightmare maps, and all 10 Music Note locations. Last verified Dec 30, 2026."
     },
     "updates": {
       "title": "Recent updates"
@@ -185,19 +185,23 @@
         {
           "label": "10 Music Notes locations",
           "href": "/guides/music-notes-locations/"
+        },
+        {
+          "label": "Christmas Snowballs and gifts",
+          "href": "/guides/christmas-update/"
         }
       ]
     },
     "closingCta": {
       "title": "Check Reverse Tower Defense codes before you hunt for a string",
-      "description": "There are no verified codes as of December 23, 2026. The confirmed free bonus is the Void Squad group reward.",
+      "description": "There are no verified codes as of December 30, 2026. Free rewards are the Void Squad group bonus and the daily Christmas lobby gifts.",
       "primary": "Working Reverse Tower Defense Codes",
       "secondary": "Join Discord"
     },
     "hero": {
-      "badge": "Fan-made wiki · verified Dec 23, 2026",
+      "badge": "Fan-made wiki · verified Dec 30, 2026",
       "title": "Reverse Tower Defense Wiki",
-      "description": "You attack the towers. Check Reverse Tower Defense codes, then use the unit tier list, Nightmare maps, and all 10 Music Note locations.",
+      "description": "You attack the towers. Check Reverse Tower Defense codes, then farm Christmas Snowballs, read the tier list, and collect all 10 Music Notes.",
       "ctaPrimary": "Play on Roblox",
       "ctaSecondary": "Working codes",
       "ctaSecondaryHref": "/codes/",
@@ -212,7 +216,7 @@
         {
           "number": "1",
           "title": "Working Reverse Tower Defense Codes",
-          "description": "December 2026 status, plus the group Gold bonus",
+          "description": "December 30 status, group Gold, and daily gifts",
           "icon": "lucide:gift",
           "href": "/codes/"
         },
@@ -232,10 +236,10 @@
         },
         {
           "number": "4",
-          "title": "Music Notes locations",
-          "description": "Exact lobby spots for all 10 colors",
-          "icon": "lucide:music",
-          "href": "/guides/music-notes-locations/"
+          "title": "Christmas Snowballs",
+          "description": "Daily gifts, Grassland farm, and holiday skins",
+          "icon": "lucide:snowflake",
+          "href": "/guides/christmas-update/"
         }
       ]
     },
@@ -252,11 +256,15 @@
           "highlights": [
             {
               "label": "Status",
-              "detail": "No verified active or expired codes as of December 23, 2026."
+              "detail": "No verified active or expired codes as of December 30, 2026."
             },
             {
               "label": "Group Gold",
               "detail": "Join Void Squad for +20% completion Gold. No code needed."
+            },
+            {
+              "label": "Daily gifts",
+              "detail": "Open 10 Christmas lobby gifts a day. They are not codes."
             },
             {
               "label": "Reverse TD",
@@ -339,11 +347,15 @@
     },
     "faq": {
       "title": "FAQ",
-      "description": "Checked against the Roblox games API and public guides on December 23, 2026.",
+      "description": "Checked against the Roblox games API and public guides on December 30, 2026.",
       "items": [
         {
           "question": "Are there any working codes?",
-          "answer": "No. Active codes and expired codes are both zero. Join the Void Squad group for +20% Gold from completion rewards instead."
+          "answer": "No. Active codes and expired codes are both zero. Join the Void Squad group for +20% Gold from completion rewards, and open the 10 daily Christmas lobby gifts."
+        },
+        {
+          "question": "How do I farm Snowballs?",
+          "answer": "Community pages say Grassland is faster than slower late maps. Destroy towers, open the daily lobby gifts, then spend Snowballs at the Merchant Christmas shop."
         },
         {
           "question": "What do I play first?",

@@ -1,7 +1,7 @@
 # Reverse Tower Defense — 事实来源表（facts.md）
 
-- 游戏：**[NOW] Reverse Tower Defense**（Roblox，开发者 ・Void Squad・；2026-12-18 抓取时标题为 `[RELEASE] Reverse Tower Defense`）
-- 抓取日期：**2026-12-23**（Undead Fields 更新复核；2026-12-18 首轮条目保留并在表内标注日期）
+- 游戏：**[❄️] Reverse Tower Defense**（Roblox，开发者 ・Void Squad・；2026-12-23 为 `[NOW] Reverse Tower Defense`；2026-12-18 为 `[RELEASE] Reverse Tower Defense`）
+- 抓取日期：**2026-12-30**（Mini Christmas Update + codes / 官方元数据复核；2026-12-23 Undead Fields 与 2026-12-18 首轮条目保留并在表内标注日期）
 - 原则：只收录能在来源页面上直接看到的内容；多源冲突的单独列在「冲突与待核实」；没有任何一条是推测补出来的。
 - 可信度标记：**官方** = Roblox 官方 API / 官方页面；**二手-多源** = 2 家以上攻略站一致；**二手-单源** = 只有 1 家攻略站；**转引** = 攻略站转述官方 Discord，本次未能直接查看 Discord 原文。社区攻略站数值一律标 **[二手]**，不得写成官方数值。
 
@@ -14,16 +14,16 @@
 | Roblox 官页 | https://www.roblox.com/games/97517793711454/Reverse-Tower-Defense | Roblox | 官方 | 2026-12-18 |
 | Place ID | 97517793711454 | https://apis.roblox.com/universes/v1/places/97517793711454/universe | 官方 | 2026-12-18 |
 | Universe ID | 10780237328 | 同上 | 官方 | 2026-12-18 |
-| 当前标题 | `[NOW] Reverse Tower Defense`（2026-12-18 为 `[RELEASE] Reverse Tower Defense`） | https://games.roblox.com/v1/games?universeIds=10780237328 | 官方 | 2026-12-23 |
-| 开发者 | ・Void Squad・（群组，ID 14061029） | 同上 | 官方 | 2026-12-23 |
-| 群组主 | VoidWisp（Roblox 用户名 NotVoidWisp，userId 251425814） | https://groups.roblox.com/v1/groups/14061029 | 官方 | 2026-12-23 |
-| 群组成员数 | 88,900（2026-12-18 为 37,765） | 同上 | 官方 | 2026-12-23 |
+| 当前标题 | `[❄️] Reverse Tower Defense`（2026-12-23 为 `[NOW] Reverse Tower Defense`；2026-12-18 为 `[RELEASE] Reverse Tower Defense`） | https://games.roblox.com/v1/games?universeIds=10780237328 | 官方 | 2026-12-30 |
+| 开发者 | ・Void Squad・（群组，ID 14061029） | 同上 | 官方 | 2026-12-30 |
+| 群组主 | VoidWisp（Roblox 用户名 NotVoidWisp，userId 251425814） | https://groups.roblox.com/v1/groups/14061029 | 官方 | 2026-12-30 |
+| 群组成员数 | 任务核验快照 **135,031**（2026-12-23 为 88,900）。本轮复核 135,034，实时值会跳动 | 同上 | 官方 | 2026-12-30 |
 | 创建时间 | 2026-12-01T17:50:04Z（北京时间 2026-12-02 01:50） | games API | 官方 | 2026-12-18 |
-| 最近更新 | 2026-12-22T20:44:58.099Z（北京时间 2026-12-23 04:44） | games API | 官方 | 2026-12-23 |
-| 实时在线（CCU） | 任务核验快照 **43,052**（2026-12-18 为 27,565）。本轮复核 games API `playing` 为 43,048，实时值会跳动 | games API | 官方 | 2026-12-23 |
-| 总访问 | 任务核验快照 22,837,729（2026-12-18 为 7,185,139）。本轮复核 22,846,300 | games API | 官方 | 2026-12-23 |
-| 收藏 | 60,150（2026-12-18 为 26,811） | games API | 官方 | 2026-12-23 |
-| 好评率 | 22,440 赞 / 1,853 踩 ≈ **92.4%**（2026-12-18 为 8,792 / 818 = 91.5%） | https://games.roblox.com/v1/games/votes?universeIds=10780237328 | 官方 | 2026-12-23 |
+| 最近更新 | 2026-12-30T01:37:04.564Z（北京时间 2026-12-30 09:37） | games API | 官方 | 2026-12-30 |
+| 实时在线（CCU） | 任务核验快照 **19,312**（2026-12-23 为 43,052）。本轮复核 games API `playing` 为 19,300，实时值会跳动 | games API | 官方 | 2026-12-30 |
+| 总访问 | 任务核验快照 38,083,129（2026-12-23 为 22,837,729）。本轮复核 38,086,135 | games API | 官方 | 2026-12-30 |
+| 收藏 | 本轮复核 79,353（2026-12-23 为 60,150） | games API | 官方 | 2026-12-30 |
+| 好评率 | 任务核验快照 32,706 赞 / 2,623 踩 ≈ **92.6%**。本轮复核 32,709 / 2,623 ≈ **92.6%**（2026-12-23 为 22,440 / 1,853 = 92.4%） | https://games.roblox.com/v1/games/votes?universeIds=10780237328 | 官方 | 2026-12-30 |
 | 服务器人数上限 | 30 | games API | 官方 | 2026-12-18 |
 | 类型 | Strategy | games API | 官方 | 2026-12-18 |
 | 官方群组页 | https://www.roblox.com/communities/14061029 | Roblox | 官方 | 2026-12-18 |
@@ -31,7 +31,7 @@
 | 官方发布预告片 | https://www.youtube.com/watch?v=YSFMcW1i4HI （频道 VoidWisp，2026-12-01 上传，131,668 播放） | YouTube（yt-dlp 元数据） | 官方 | 2026-12-18 |
 
 ### 官方简介（原文）
-来源：games API，2026-12-23。正文与 2026-12-18 相同，末尾多了一行 `The towers have had it easy for too long. 💀`。
+来源：games API，2026-12-30。正文与 2026-12-23 相同，末尾仍是 `The towers have had it easy for too long. 💀`。Mini Christmas Update **没有**改官方简介。
 
 > You've defended the base a thousand times. Now it's your turn to destroy it.
 >
@@ -51,7 +51,7 @@
 简介里**没有提到 codes**。
 
 ### 游戏通行证（Game Passes，官方 API）
-来源：https://apis.roblox.com/game-passes/v1/universes/10780237328/game-passes?passView=Full&pageSize=100 ，2026-12-23 复核仍为 5 个，价格与说明未变。
+来源：https://apis.roblox.com/game-passes/v1/universes/10780237328/game-passes?passView=Full&pageSize=100 ，2026-12-30 复核仍为 5 个，价格与说明未变。
 
 | 通行证 | 价格（Robux） | 官方说明 |
 | --- | --- | --- |
@@ -64,27 +64,27 @@
 二手补充（treyexgaming 新手指南，二手-单源）：部分通行证也可用 Gold 购买（x2 Time Speed 100,000 Gold，其余 200,000 Gold），所有通行证可赠送。上线前建议进游戏核实。
 
 ### 徽章（Badges，官方 API，共 17 个）
-来源：https://badges.roblox.com/v1/universes/10780237328/badges?limit=100 ，2026-12-23。总数仍为 17，与 2026-12-18 相同。Undead Fields 更新**没有**新增徽章。社区站写 Nightmare 通关给 **Gravedancer** 称号，该名称不在徽章 API 列表中。
+来源：https://badges.roblox.com/v1/universes/10780237328/badges?limit=100 ，2026-12-30。总数仍为 17，与 2026-12-18 / 2026-12-23 相同。Undead Fields 与 Mini Christmas Update **都没有**新增徽章。社区站写 Nightmare 通关给 **Gravedancer** 称号，该名称不在徽章 API 列表中。AllThingsHow 另报圣诞礼物极低概率给 **Jolly** 称号，同样不在徽章 API 列表中。
 
 | 徽章 | 条件 | 累计获得 | 近 24h 获得 |
 | --- | --- | --- | --- |
-| Wildheart | Beat Grassland on Nightmare | 580,335 | 70,374 |
-| Dunewalker | Beat Sands Of Eternity on Nightmare | 200,272 | 33,293 |
-| Maestro | Collect all Music Notes | 106,710 | 17,088 |
-| Icebreaker | Beat Shiverpeak on Nightmare | 89,423 | 21,041 |
-| Speedrunner | Win during wave 1 | 81,567 | 17,355 |
-| Puppet | Choose Indecisive and Hopeless in Endless | 69,000 | 12,689 |
-| Aura Farmer | Win solo with only 1 unit spawned | 38,131 | 6,388 |
-| Just a Baby | Win without spawning units or using potions | 32,939 | 6,297 |
-| Rich! Millionaire! | Have 1,000,000 Gold | 17,287 | 3,988 |
-| Unstable | Reach 50 energy during a game | 7,485 | 1,851 |
-| Overgrown | Beat round 25 in Grassland Endless | 7,224 | 3,330 |
-| Rising Star | Reach top 100 on any endless leaderboard | 5,078 | 3,934 |
-| Juiced Up | Have 10 effects on one of your units at once | 1,750 | 482 |
-| Champion | Reach top 10 on any endless leaderboard | 1,205 | 998 |
-| The One | Reach #1 on any endless leaderboard | 216 | 189 |
-| Sun God | Beat round 25 in Sands Of Eternity Endless | 177 | 57 |
-| Cold Blooded | Beat round 25 in Shiverpeak Endless | 50 | 1 |
+| Wildheart | Beat Grassland on Nightmare | 854,935 | 24,476 |
+| Dunewalker | Beat Sands Of Eternity on Nightmare | 334,021 | 11,266 |
+| Maestro | Collect all Music Notes | 176,585 | 6,064 |
+| Icebreaker | Beat Shiverpeak on Nightmare | 171,782 | 7,042 |
+| Speedrunner | Win during wave 1 | 169,210 | 7,914 |
+| Puppet | Choose Indecisive and Hopeless in Endless | 132,673 | 5,500 |
+| Just a Baby | Win without spawning units or using potions | 65,511 | 3,206 |
+| Aura Farmer | Win solo with only 1 unit spawned | 64,694 | 2,360 |
+| Rich! Millionaire! | Have 1,000,000 Gold | 46,279 | 3,417 |
+| Overgrown | Beat round 25 in Grassland Endless | 32,260 | 2,472 |
+| Unstable | Reach 50 energy during a game | 20,721 | 1,539 |
+| Rising Star | Reach top 100 on any endless leaderboard | 6,722 | 112 |
+| Juiced Up | Have 10 effects on one of your units at once | 4,827 | 406 |
+| Champion | Reach top 10 on any endless leaderboard | 1,726 | 37 |
+| Sun God | Beat round 25 in Sands Of Eternity Endless | 1,204 | 175 |
+| The One | Reach #1 on any endless leaderboard | 299 | 12 |
+| Cold Blooded | Beat round 25 in Shiverpeak Endless | 272 | 58 |
 
 二手补充（treyexgaming，二手-单源）：称号还包括 Beginner（初始）、I Swear I Saw Him（在游戏里遇到开发者）、Bob's Buddy（加入群组）。
 
@@ -92,17 +92,24 @@
 
 ## 2. 兑换码（Codes）
 
-### 结论（2026-12-23 复核）
+### 结论（2026-12-30 复核）
 - **Active Codes：0 个**（没有任何可核验的有效兑换码）
 - **Expired Codes：0 个**
-- Undead Fields 更新**没有**新增兑换码。
-- **待核查（不可写入 Active）**：`RETRO`、`FREETIX`、`NEW` —— 仅 RobloxTools.net 列为「Check（玩家报告，可能无效）」
-- **属于别的游戏、不要收录**：`69420`、`5164627` —— GamsGo 说明这是 *Reversed Tower Defense*（Place 97092209206472，另一款 Roblox 游戏）里的保险箱谜题答案
+- **没有兑换码 UI / 兑换系统**（多家 2026-12-26 至 2026-12-28 来源再次确认）
+- Undead Fields 更新与 Mini Christmas Update **都没有**新增兑换码。
+- **待核查（不可写入 Active）**：`RETRO`、`FREETIX`、`NEW` —— 仅 RobloxTools.net 列为「Check（玩家报告，可能无效）」；GamsGo 另列 `RELEASE` 为玩家投稿、未确认
+- **属于别的游戏、不要收录**：`69420`、`5164627` —— GamsGo 说明这是 *Reversed Tower Defense*（Place 97092209206472，另一款 Roblox 游戏）里的保险箱谜题答案。禁止把 *Reversed Tower Defense* 或其他游戏的码混进本表。
 
 ### 交叉核查表
 
 | 来源 | 日期 | 说法 |
 | --- | --- | --- |
+| Roblox 官方简介（games API） | 2026-12-30 | 未提 codes |
+| https://www.destructoid.com/roblox-reverse-tower-defense-codes/ | 2026-12-28 | 0 active / 0 expired；目前没有兑换码系统 |
+| https://progameguides.com/roblox/roblox-reverse-tower-defense-codes/ | 2026-12-28 | 0 active / 0 expired；没有 code-entry 功能 |
+| https://beebom.com/reverse-tower-defense-codes/ | 2026-12-22（2026-12-30 再读） | 0 codes；游戏目前没有兑换码系统 |
+| https://allthings.how/reverse-tower-defense-codes/ | 2026-12-26 | 0 codes；Shop / Settings / Inventory 等菜单都没有兑换框 |
+| https://reversetd.com/codes/ | 2026-12-30 再读 | 0 codes；Undead Fields 与 Mini Christmas 更新都没有带来任何码 |
 | Roblox 官方简介（games API） | 2026-12-23 | 未提 codes |
 | https://beebom.com/reverse-tower-defense-codes/ | 2026-12-22 | 0 codes；游戏目前没有兑换码系统 |
 | https://reversetd.com/codes/ | 2026-12-23 | 0 codes；写明 Undead Fields 更新没有带来任何码 |
@@ -124,7 +131,7 @@
 - **没有确认的兑换入口。** RobloxTools.net：「exact code-box location is not confirmed」；reversetowerdefense.wiki：「The exact code-entry location has not been confirmed」；数据集与 bylab 称「没有兑换码界面」。
 - reversetowerdefenses.wiki 的 controls 页写了「在大厅 Codes / Shop / gift UI 兑换」，但该站在 codes 页又暗示会有「code drops」，与官方转述矛盾，**不可采用**。
 - 多家来源一致提醒：不要去 roblox.com/redeem（那是 Roblox 礼品卡入口）。
-- **可确认的免费奖励**：加入 ・Void Squad・ 群组 → 通关奖励 Gold +20%（官方简介原文）。
+- **可确认的免费奖励**：加入 ・Void Squad・ 群组 → 通关奖励 Gold +20%（官方简介原文）。游戏内 Achievements 也给免费奖励。Mini Christmas 期间另有大厅 **10 个每日隐藏圣诞礼物**（见第 7 节，[二手-多源]）。
 
 ### YouTube（2026 年 12 月）
 | 视频 | 频道 | 上传 | 播放 |
@@ -156,7 +163,7 @@ X 帖 https://x.com/BLOXG_/status/2135393118358778107 （@BLOXG_，2026-12-22T15
 
 ### 3.1 基本玩法（官方简介 + 二手-多源）
 - 反向塔防：玩家是进攻方，派单位沿路推进，摧毁敌方塔和 Main Base；能量（Energy）耗尽前没推掉就输。
-- 资源：**Gold**（通关奖励、AFK Gold）、**Echo**（Life / Ancient / Cryo，分别来自三张地图，摧毁塔也会掉）、**Unit Crates**（胜利奖励）、Merchant 库存、Energy（局内）。（GamsGo codes 页资源表）
+- 资源：**Gold**（通关奖励、AFK Gold）、**Echo**（Life / Ancient / Cryo，分别来自三张地图，摧毁塔也会掉）、**Unit Crates**（胜利奖励）、Merchant 库存、Energy（局内）。（GamsGo codes 页资源表）Mini Christmas 期间另有活动货币 **Snowballs**（见第 7 节，[二手-多源]）。
 - 开局槽位：1 个单位槽、1 个药水槽、1 个符文槽、0 个 Boss 槽；免费根节点 Awakening 给 +3 最大能量、+1 单位槽、+1 Boss 槽。（treyexgaming 新手指南、grindnstrat 技能树指南，二手）
 - 玩家等级来自**升级单位**（每次单位升级 100 EXP，每级需 250 EXP），每升一级得 1 技能点 SP。（treyexgaming，二手-单源）
 
@@ -306,6 +313,7 @@ Endless：第五难度，地图 Nightmare 机制常驻；回合间投票选 Endl
 | 2026-12-14 | 新增自动重进（Auto-rejoin；超过 20 分钟的 Endless 不适用）；预告 Undead Fields |
 | 2026-12-17 | Tornado 推力略降；Sands Of Eternity Endless 的 Desert Core 上限设为 3；Rebound 不再作用于 Main Base |
 | 2026-12-22 | 官方虚拟活动 Undead Fields 上线（见第 6 节）。玩法细节来自社区站，标 [二手] |
+| ~2026-12-27 | Mini Christmas Update 上线（见第 7 节）。官方 games API 在 2026-12-30 的标题为 `[❄️] Reverse Tower Defense`。玩法细节来自社区站，标 [二手] |
 
 ### 3.9 社区共识（Tier List）
 - 多家一致的顶层：**Bass Booster**、**Eye Of The Dune**、**Snowy Squad**，多数也把 **Little Sun** 放 S（0 费 + 防冻）。
@@ -362,7 +370,13 @@ Endless：第五难度，地图 Nightmare 机制常驻；回合间投票选 Endl
 6. 竞品首页数据过时：reversetowerdefensewiki.online 首页仍写「1.5M+ Visits / 5.2K+ Favorites」。
 7. Undead Fields 的等级、奖励、塔/单位数值、进化材料掉率：目前主要来自 reversetd.com 一家社区站，标 [二手-单源]。YouTube 视频与官方活动 API 只证明更新上线，不提供完整数值表。
 8. Crypt Crate 掉率（reversetd.com 写 Rare 约七箱一次、Reaper 约五十分之一）未写入站点正文，避免把单源掉率当成事实。
-9. 官方徽章 API 仍为 17 个，没有 Undead Fields 徽章。Gravedancer 按社区站记为称号。
+9. 官方徽章 API 仍为 17 个，没有 Undead Fields 徽章，也没有 Christmas 徽章。Gravedancer 按社区站记为称号。Jolly 称号目前只有 AllThingsHow 一家报告。
+10. 圣诞礼物位置：reversetd.com 写「每个玩家随机、每日重置」；AllThingsHow 列出若干大厅观察点，并写礼物会在当天换位置重生。两说并存，正文不要写成唯一固定路线。
+11. Grave Digger 圣诞皮肤名：AllThingsHow 截图为 **Last Christmas**；reversetd.com 写 **Santa Grave Digger**。
+12. Snowball 农场数字因阵容与计时方法不同而不一致：reversetd.com 报 Grassland Nightmare 7–8 秒、每次 14–15；AllThingsHow 报 Nightmare 13–14、约 16/分钟，以及 Grassland Endless 1–10 回合合计约 297、约 19/分钟。共识只到「Grassland 快过后期慢图」。
+13. Boulder 的 **Snowball** 隐藏皮肤：仅 AllThingsHow 报告来自特殊大厅礼物，位置未知。
+14. 通行证 Gold 标价：旧来源 treyexgaming 写 x2 Time Speed 100,000 Gold、其余 200,000；AllThingsHow 2026-12-26 写 x2 Time Speed 200,000、其余 400,000，VIP 仅 Robux。以游戏内商店为准。
+15. 官方虚拟活动 API 在 2026-12-30 仍只列出 Undead Fields 活动（窗口已于 2026-12-29 结束），`eventStatus` 仍返回 active。没有单独的 Christmas 官方活动条目。
 
 ---
 
@@ -438,3 +452,60 @@ Endless：第五难度，地图 Nightmare 机制常驻；回合间投票选 Endl
 - 技能：First Strike、Blitz、Salvage、Sabotage、Second Phase、Golden Tower、Offline Rewards（最长 6 小时，可升级到 24 小时）。Strength 与 Vitality 上限升到 15 级。
 - 增强：Essence Cultist（Dmg 5→6，HP 680→800，Speed 8→10）、Eye Of The Dune（Dmg 20→25，HP 1,800→2,250）、Snowy Squad（HP 4,000→5,000）、Cryogen（Dmg 85→100）、Bass Booster（光环范围 20→25）、Barb/Knight/Rocky 移速加快、Mr Coin 攻击 15 range 内所有塔（生成间隔 8s→15s）。
 - 削弱/改动：Urn Keeper（5→3 Mummies）、Cataclysm Potion（直接命中 50% 最大生命，不再秒杀）、**Cloning Potion 移除**（换成 Hijack Potion：最近的塔为你作战 60 秒）、更新地图的单位升级 Gold 惩罚从 25% 提到 50%。
+
+---
+
+## 7. Mini Christmas Update（约 2026-12-27 上线，2026-12-30 复核）
+
+### 7.1 官方侧能确认的部分（官方）
+- games API 当前标题：`[❄️] Reverse Tower Defense`（2026-12-23 为 `[NOW] Reverse Tower Defense`）。
+- `updated`：2026-12-30T01:37:04.564Z（北京时间 2026-12-30 09:37）。
+- 官方简介未改，仍未提 codes，也未写 Snowballs / 圣诞商店。
+- 徽章 API 仍为 17 个，没有新增徽章。
+- 虚拟活动 API 没有单独的 Christmas 活动条目。
+- 官方标题里的雪花与 `updated` 时间戳只证明游戏刚更新过。下面的玩法细节全部来自社区站，标 **[二手]**。
+
+### 7.2 更新范围（[二手-多源] https://reversetd.com/christmas-update/ 与 https://allthings.how/reverse-tower-defense-snowballs/ ）
+- 雪地主题大厅。
+- 活动货币 **Snowballs**。
+- 大厅每天 10 个隐藏圣诞礼物。
+- Merchant **Christmas Shop**，出售限时单位皮肤与箱子。
+- **没有新增单位**。reversetd.com 写明 36 个单位数值全部不变。
+
+### 7.3 如何获得 Snowballs（[二手-多源]，细节有单源补充）
+- 对局中摧毁敌方塔。AllThingsHow：胜利结算出现在 **Loot From Towers**，不在 Completion Rewards。
+- 打开大厅每日圣诞礼物：红色盒子、黄色丝带，走进去即可打开；计数到 10/10。与 10 个永久 Music Notes 不同，礼物会刷新/轮换并每日重置。
+- 礼物奖励（AllThingsHow，[二手-单源] 细节）：Echo（Life Echo / Ancient Echo）、Snowballs（单盒最高报告 130）、稀有 Rune Crate、极低概率 **Jolly** 玩家称号。多数礼物给 Echo，不要把礼物当成稳定 Snowball 来源。
+- reversetd.com：单盒可给出超过 100 Snowballs，并称礼物是每日最快的起步。
+
+### 7.4 大厅礼物位置（冲突，见第 5 节第 10 条）
+- reversetd.com：位置对每个玩家随机，每日重置；建议查 leaderboard 角落、岛屿周围、商店摊位后面、合成桥附近。
+- AllThingsHow：给出 Play / Leaderboards / Merchant / Craft 等观察点，并写礼物会在当天换位置出现；已打开的礼物至少 50 分钟内不再出现。重置时刻未知。
+
+### 7.5 Snowball 农场（共识：Grassland 快过后期慢图；具体数字分源）
+- reversetd.com：Grassland Nightmare，Boulder 槽 4 + Bass Booster 槽 2 + Mr Coin 槽 1，7–8 秒一局，每次约 14–15 Snowballs。称 Undead Fields 约 10 且更慢。
+- AllThingsHow：Grassland Endless 第 1–10 回合合计约 297 Snowballs（约 19/分钟；每摧毁一座塔 3 Snowballs；失败/中途离开仍保留已获得的 Snowballs）。Grassland Nightmare 每次 13–14（其测试队约 16/分钟）。Endless 每回合摧毁塔数增加，收益至少每回合 +3。
+
+### 7.6 Merchant Christmas Shop 与限时皮肤
+两家一致：
+- 大厅红顶 Merchant 摊位，点 Leave 上方的红色 **Christmas** 按钮。
+- 每次 3 个轮换商品（2 皮肤 + 1 箱子），与常规 Merchant 同一补货计时（30 分钟；VIP 15 分钟）。
+- 装备：打开 My Units / Units，点单位，再点小衣架图标。
+
+报告价格（AllThingsHow 2026-12-27；箱子、Gingerbread Rocky、Grave Digger 皮肤、衣架 UI 与 reversetd.com 交叉）：
+
+| 商品 | Snowballs | 说明 | 可信度 |
+| --- | --- | --- | --- |
+| Potion Crate | 1,000 | 随机药水箱 | 二手-多源（价格以 AllThingsHow 表为准） |
+| Rune Crate | 4,000 | 随机符文箱 | 二手-多源 |
+| Gingerbread（Rocky） | 5,000 | 限时皮肤 | 二手-多源 |
+| Gummy Worm（Parasite） | 10,000 | 限时皮肤 | 二手-单源（AllThingsHow 价格表） |
+| Lost Ornament（Boulder） | 15,000 | 限时皮肤 | 二手-单源 |
+| Winter Mixtape（Bass Booster） | 20,000 | 限时皮肤 | 二手-单源 |
+| Last Christmas（Grave Digger） | 25,000 | AllThingsHow 截图名；reversetd.com 称 Santa Grave Digger | 名称冲突 |
+| Christmas Tree（Sproutling） | 30,000 | 限时皮肤 | 二手-单源 |
+
+特殊隐藏皮肤（[二手-单源] AllThingsHow）：Boulder 的 **Snowball** 皮肤来自特殊隐藏大厅礼物，不在商店出售。位置未知。
+
+### 7.7 Codes
+reversetd.com/codes/ 写明 Mini Christmas 更新没有带来任何码。与第 2 节 2026-12-30 复核一致：0 active / 无兑换系统。
